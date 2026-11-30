@@ -1,133 +1,827 @@
-<!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>TURNAMEN MOBILE LEGEND SL S3 · Edisi Natal</title>
-<meta name="description" content="Pusat resmi Turnamen Mobile Legend SL S3 Edisi Natal: jadwal, klasemen, playoff, peraturan dan prize pool.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oxanium:wght@500;600;700;800&display=swap" rel="stylesheet">
+<meta name="description" content="Website resmi Turnamen Mobile Legend SL S3 Edisi Natal. Jadwal, klasemen, playoff, peraturan dan prize pool.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oxanium:wght@500;600;700;800&display=swap" rel="stylesheet">
+
 <style>
-:root{--bg:oklch(0.14 0.04 160);--fg:oklch(0.97 0.01 90);--card:oklch(0.19 0.05 160);
---primary:oklch(0.55 0.22 27);--primary-fg:oklch(0.98 0.01 90);--secondary:oklch(0.25 0.07 160);
---muted:oklch(0.78 0.04 130);--border:oklch(0.34 0.07 150);--gold:oklch(0.86 0.13 85);--red:oklch(0.62 0.22 27);
---disp:"Oxanium",system-ui,sans-serif;--sans:"Inter",system-ui,sans-serif;color-scheme:dark}
+:root{
+--bg:oklch(.14 .04 160);
+--fg:oklch(.97 .01 90);
+--card:oklch(.19 .05 160);
+--primary:oklch(.55 .22 27);
+--primary-fg:oklch(.98 .01 90);
+--secondary:oklch(.25 .07 160);
+--muted:oklch(.78 .04 130);
+--border:oklch(.34 .07 150);
+--gold:oklch(.86 .13 85);
+--red:oklch(.62 .22 27);
+--disp:"Oxanium",system-ui,sans-serif;
+--sans:"Inter",system-ui,sans-serif;
+color-scheme:dark;
+}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
-body{background:var(--bg);color:var(--fg);font-family:var(--sans);min-height:100vh;
-padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
-background-image:radial-gradient(ellipse at 85% -10%,oklch(0.4 0.16 27 / .35),transparent 55%),
-radial-gradient(ellipse at 0% 100%,oklch(0.38 0.12 150 / .4),transparent 55%);background-attachment:fixed}
-a{color:inherit;text-decoration:none}ul,ol{list-style:none}
-.hex{clip-path:polygon(15% 0,85% 0,100% 50%,85% 100%,15% 100%,0 50%)}
-.clip-cut{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px))}
-.glow{text-shadow:0 0 30px oklch(0.62 0.22 27 / .6)}
-.gold{color:var(--gold)}.muted{color:var(--muted)}
-#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
-.lights{height:14px;background:
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{
+background:var(--bg);
+color:var(--fg);
+font-family:var(--sans);
+min-height:100vh;
+background-image:
+radial-gradient(ellipse at 85% -10%,oklch(.4 .16 27 / .35),transparent 55%),
+radial-gradient(ellipse at 0% 100%,oklch(.38 .12 150 / .4),transparent 55%);
+background-attachment:fixed;
+}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+.hex{
+clip-path:polygon(15% 0,85% 0,100% 50%,85% 100%,15% 100%,0 50%);
+}
+.clip-cut{
+clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px));
+}
+.glow{text-shadow:0 0 30px oklch(.62 .22 27 / .6)}
+.gold{color:var(--gold)}
+.muted{color:var(--muted)}
+#snow{
+position:fixed;inset:0;width:100%;height:100%;
+pointer-events:none;z-index:50;
+}
+.lights{
+height:14px;
+background:
 radial-gradient(circle at 10px 7px,var(--red) 0 4px,transparent 5px) 0 0/40px 14px,
-radial-gradient(circle at 30px 7px,oklch(0.8 0.2 145) 0 4px,transparent 5px) 0 0/40px 14px;
-animation:tw 2s steps(2) infinite}
+radial-gradient(circle at 30px 7px,oklch(.8 .2 145) 0 4px,transparent 5px) 0 0/40px 14px;
+animation:tw 2s steps(2) infinite;
+}
 @keyframes tw{50%{opacity:.55}}
-header{position:sticky;top:0;z-index:20;border-bottom:1px solid var(--border);
-background:oklch(0.14 0.04 160 / .88);backdrop-filter:blur(12px)}
-.hwrap{max-width:1152px;margin:0 auto;display:flex;flex-direction:column;gap:12px;padding:12px 32px 16px}
+header{
+position:sticky;top:0;z-index:20;
+border-bottom:1px solid var(--border);
+background:oklch(.14 .04 160 / .92);
+backdrop-filter:blur(12px);
+}
+.hwrap{
+max-width:1152px;margin:auto;
+display:flex;flex-direction:column;gap:12px;
+padding:12px 32px 16px;
+}
 .brand{display:flex;align-items:center;gap:12px}
-.logo{display:grid;place-items:center;width:40px;height:40px;background:var(--primary);
-font-family:var(--disp);font-size:18px;font-weight:800;color:var(--primary-fg)}
-.bname2{font-family:var(--disp);font-size:13px;font-weight:700;letter-spacing:.05em;line-height:1.25}
-.bname2 small{display:block;font-size:10px;letter-spacing:.3em;color:var(--gold)}
+.logo{
+display:grid;place-items:center;width:40px;height:40px;
+background:var(--primary);font-family:var(--disp);
+font-size:18px;font-weight:800;color:var(--primary-fg);
+}
+.bname2{
+font-family:var(--disp);font-size:13px;
+font-weight:700;letter-spacing:.05em;line-height:1.25;
+}
+.bname2 small{
+display:block;font-size:10px;letter-spacing:.3em;color:var(--gold);
+}
 nav{display:flex;gap:4px;overflow-x:auto;margin:0 -4px}
-nav a{white-space:nowrap;padding:8px 12px;font-family:var(--disp);font-size:12px;font-weight:600;
-text-transform:uppercase;letter-spacing:.1em;color:var(--muted);transition:color .2s,background .2s}
-nav a:hover{color:var(--fg)}nav a.on{background:var(--primary);color:var(--primary-fg)}
-main{max-width:1152px;margin:0 auto;padding:48px 32px}
-footer{border-top:1px solid var(--border);padding:32px;text-align:center;font-family:var(--disp);font-size:12px;letter-spacing:.3em;color:var(--muted)}
-.panel{border:1px solid var(--border);background:oklch(0.19 0.05 160 / .85)}
-.panelhead{border-bottom:1px solid var(--border);padding:12px 20px;font-family:var(--disp);font-size:13px;font-weight:700;letter-spacing:.3em}
-.list li{border-bottom:1px solid var(--border);padding:12px 20px}.list li:last-child{border-bottom:0}
+nav a{
+white-space:nowrap;padding:8px 12px;
+font-family:var(--disp);font-size:12px;font-weight:600;
+text-transform:uppercase;letter-spacing:.1em;color:var(--muted);
+}
+nav a:hover{color:var(--fg)}
+nav a.on{background:var(--primary);color:var(--primary-fg)}
+main{max-width:1152px;margin:auto;padding:48px 32px}
+footer{
+border-top:1px solid var(--border);padding:32px;
+text-align:center;font-family:var(--disp);
+font-size:12px;letter-spacing:.3em;color:var(--muted);
+}
+.panel{
+border:1px solid var(--border);
+background:oklch(.19 .05 160 / .85);
+}
+.panelhead{
+border-bottom:1px solid var(--border);padding:12px 20px;
+font-family:var(--disp);font-size:13px;
+font-weight:700;letter-spacing:.3em;
+}
+.list li{border-bottom:1px solid var(--border);padding:12px 20px}
+.list li:last-child{border-bottom:0}
 .badge{display:flex;align-items:center;gap:12px;min-width:0}
-.badge .hex{display:grid;place-items:center;width:40px;height:40px;flex:none;background:var(--secondary);font-family:var(--disp);font-size:13px;font-weight:700;color:var(--gold)}
-.bname{font-weight:600;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.tag{display:inline-block;border:1px solid var(--border);padding:2px 8px;font-family:var(--disp);font-size:11px;font-weight:600;letter-spacing:.1em;color:var(--muted)}
-.tag.gold{border-color:oklch(0.86 0.13 85 / .5);color:var(--gold)}
-.kicker{font-family:var(--disp);font-size:12px;font-weight:600;letter-spacing:.35em;color:var(--gold)}
+.badge .hex{
+display:grid;place-items:center;width:40px;height:40px;
+flex:none;background:var(--secondary);
+font-family:var(--disp);font-size:13px;
+font-weight:700;color:var(--gold);
+}
+.bname{
+font-weight:600;color:var(--muted);
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+}
+.tag{
+display:inline-block;border:1px solid var(--border);
+padding:2px 8px;font-family:var(--disp);
+font-size:11px;font-weight:600;letter-spacing:.1em;color:var(--muted);
+}
+.tag.gold{border-color:oklch(.86 .13 85 / .5);color:var(--gold)}
+.kicker{
+font-family:var(--disp);font-size:12px;
+font-weight:600;letter-spacing:.35em;color:var(--gold);
+}
 .pagehead{margin-bottom:40px}
-.pagehead h1{font-family:var(--disp);font-size:56px;font-weight:700;text-transform:uppercase;line-height:1;letter-spacing:-.02em;margin-top:8px}
+.pagehead h1{
+font-family:var(--disp);font-size:56px;font-weight:700;
+text-transform:uppercase;line-height:1;letter-spacing:-.02em;margin-top:8px;
+}
 .sub{max-width:672px;color:var(--muted);margin-top:16px}
-.hero{position:relative;overflow:hidden;border:1px solid var(--border);background:oklch(0.19 0.05 160 / .6);padding:96px 48px}
-.blob{position:absolute;right:-96px;top:-96px;width:384px;height:384px;border-radius:50%;background:oklch(0.55 0.22 27 / .25);filter:blur(64px)}
+.hero{
+position:relative;overflow:hidden;
+border:1px solid var(--border);
+background:oklch(.19 .05 160 / .6);
+padding:96px 48px;
+}
+.blob{
+position:absolute;right:-96px;top:-96px;
+width:384px;height:384px;border-radius:50%;
+background:oklch(.55 .22 27 / .25);filter:blur(64px);
+}
 .tree{position:absolute;right:48px;bottom:24px;font-size:140px;line-height:1;opacity:.9}
 .heroin{position:relative;max-width:768px}
-.hero h2{font-family:var(--disp);font-size:72px;font-weight:800;text-transform:uppercase;line-height:.95;letter-spacing:-.02em;margin-top:24px}
+.hero h2{
+font-family:var(--disp);font-size:72px;font-weight:800;
+text-transform:uppercase;line-height:.95;letter-spacing:-.02em;margin-top:24px;
+}
 .lead{max-width:576px;font-size:18px;color:var(--muted);margin-top:24px}
-.row{display:flex;flex-wrap:wrap;gap:8px}.mt8{margin-top:32px;gap:12px}
-.btn{display:inline-block;padding:12px 24px;font-family:var(--disp);font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;transition:filter .2s,background .2s}
-.btn.primary{background:var(--primary);color:var(--primary-fg)}.btn.primary:hover{filter:brightness(1.15)}
-.btn.ghost{border:1px solid var(--border)}.btn.ghost:hover{background:var(--secondary)}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--border);margin-top:64px}
-.stat{padding:24px;border-right:1px solid var(--border)}.stat:last-child{border-right:0}
-.statnum{font-family:var(--disp);font-size:36px;font-weight:700;color:var(--gold)}
-.lbl{margin-top:4px;font-family:var(--disp);font-size:12px;text-transform:uppercase;letter-spacing:.25em;color:var(--muted)}
-.sechead{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin:48px 0 24px}
-.sechead h3{font-family:var(--disp);font-size:24px;font-weight:700;text-transform:uppercase;letter-spacing:.025em}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.mt8{margin-top:32px;gap:12px}
+.btn{
+display:inline-block;padding:12px 24px;
+font-family:var(--disp);font-size:13px;font-weight:700;
+text-transform:uppercase;letter-spacing:.1em;
+}
+.btn.primary{background:var(--primary);color:var(--primary-fg)}
+.btn.ghost{border:1px solid var(--border)}
+.btn.ghost:hover{background:var(--secondary)}
+.stats{
+display:grid;grid-template-columns:repeat(4,1fr);
+border:1px solid var(--border);margin-top:64px;
+}
+.stat{padding:24px;border-right:1px solid var(--border)}
+.stat:last-child{border-right:0}
+.statnum{
+font-family:var(--disp);font-size:36px;
+font-weight:700;color:var(--gold);
+}
+.lbl{
+margin-top:4px;font-family:var(--disp);
+font-size:12px;text-transform:uppercase;
+letter-spacing:.25em;color:var(--muted);
+}
+.sechead{
+display:flex;align-items:flex-end;justify-content:space-between;
+gap:16px;margin:48px 0 24px;
+}
+.sechead h3{
+font-family:var(--disp);font-size:24px;
+font-weight:700;text-transform:uppercase;
+}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .mt5{margin-top:20px}
-.stack>*+*{margin-top:32px}.stack.big>*+*{margin-top:48px}
+.stack>*+*{margin-top:32px}
+.stack.big>*+*{margin-top:48px}
 .dayhead{display:flex;align-items:center;gap:12px;margin-bottom:12px}
-.dayhead h3{font-family:var(--disp);font-size:18px;font-weight:700;text-transform:uppercase;letter-spacing:.1em}
-.pad{padding:16px}.p6{padding:24px}.p8{padding:32px}
-.meta{display:flex;justify-content:space-between;font-family:var(--disp);font-size:11px;letter-spacing:.1em;color:var(--muted);margin-bottom:12px}
-.vs{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px}
+.dayhead h3{
+font-family:var(--disp);font-size:18px;
+font-weight:700;text-transform:uppercase;letter-spacing:.1em;
+}
+.pad{padding:16px}
+.p6{padding:24px}
+.p8{padding:32px}
+.meta{
+display:flex;justify-content:space-between;
+font-family:var(--disp);font-size:11px;
+letter-spacing:.1em;color:var(--muted);margin-bottom:12px;
+}
+.vs{
+display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
+align-items:center;gap:12px;
+}
 .vtxt{font-family:var(--disp);font-size:14px;font-weight:700;color:var(--red)}
 table{width:100%;border-collapse:collapse;font-size:14px}
-th{font-family:var(--disp);font-size:11px;letter-spacing:.1em;color:var(--muted);text-align:left;padding:8px 12px;border-bottom:1px solid var(--border)}
-td{padding:8px 12px;border-bottom:1px solid var(--border)}tbody tr:last-child td{border-bottom:0}
-tr.q{background:oklch(0.55 0.22 27 / .08)}
-.rank{font-family:var(--disp);font-weight:700}.cellnum{font-variant-numeric:tabular-nums}.scroll{overflow-x:auto}
-.brk{font-family:var(--disp);font-size:18px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;margin-bottom:16px}
+th{
+font-family:var(--disp);font-size:11px;letter-spacing:.1em;
+color:var(--muted);text-align:left;padding:8px 12px;
+border-bottom:1px solid var(--border);
+}
+td{padding:8px 12px;border-bottom:1px solid var(--border)}
+tbody tr:last-child td{border-bottom:0}
+tr.q{background:oklch(.55 .22 27 / .08)}
+.rank{font-family:var(--disp);font-weight:700}
+.cellnum{font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+.brk{
+font-family:var(--disp);font-size:18px;font-weight:700;
+text-transform:uppercase;letter-spacing:.1em;margin-bottom:16px;
+}
 .bracket{display:flex;gap:20px;overflow-x:auto;padding-bottom:12px}
-.col{display:flex;flex-direction:column;justify-content:space-around;gap:16px}.minw{min-width:240px}
-.pfhead{display:flex;justify-content:space-between;border-bottom:1px solid var(--border);padding:8px 12px;font-family:var(--disp);font-size:11px;letter-spacing:.1em}
-.pf{display:flex;justify-content:space-between;border-bottom:1px solid var(--border);padding:10px 12px;font-size:14px}.pf:last-child{border-bottom:0}
-.dash{font-family:var(--disp)}.goldborder{border-color:oklch(0.86 0.13 85 / .6)}
-.gf{max-width:448px;margin:0 auto;text-align:center}.gf .panel{margin-top:16px;text-align:left}
-.rules li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:12px;padding:16px 20px;border-bottom:1px solid var(--border)}
+.col{display:flex;flex-direction:column;justify-content:space-around;gap:16px}
+.minw{min-width:240px}
+.pfhead{
+display:flex;justify-content:space-between;
+border-bottom:1px solid var(--border);
+padding:8px 12px;font-family:var(--disp);
+font-size:11px;letter-spacing:.1em;
+}
+.pf{
+display:flex;justify-content:space-between;
+border-bottom:1px solid var(--border);padding:10px 12px;font-size:14px;
+}
+.pf:last-child{border-bottom:0}
+.dash{font-family:var(--disp)}
+.gf{max-width:448px;margin:0 auto;text-align:center}
+.gf .panel{margin-top:16px;text-align:left}
+.rules li{
+display:grid;grid-template-columns:48px minmax(0,1fr);
+gap:12px;padding:16px 20px;border-bottom:1px solid var(--border);
+}
 .rules li:last-child{border-bottom:0}
 .rn{font-family:var(--disp);font-size:18px;font-weight:700;color:var(--red)}
-.center{text-align:center}.between{display:flex;align-items:center;justify-content:space-between}
-.hex.big{width:56px;height:56px;display:grid;place-items:center;background:var(--secondary);font-family:var(--disp);font-size:24px;font-weight:800;color:var(--gold);margin:0 auto}
-.up{font-family:var(--disp);font-size:20px;font-weight:700;text-transform:uppercase;letter-spacing:.1em}
-.amt{margin-top:8px;font-family:var(--disp);font-size:30px;font-weight:700;color:var(--gold)}
+.center{text-align:center}
+.between{display:flex;align-items:center;justify-content:space-between}
+.hex.big{
+width:56px;height:56px;display:grid;place-items:center;
+background:var(--secondary);font-family:var(--disp);
+font-size:24px;font-weight:800;color:var(--gold);margin:0 auto;
+}
+.up{
+font-family:var(--disp);font-size:20px;
+font-weight:700;text-transform:uppercase;letter-spacing:.1em;
+}
+.amt{
+margin-top:8px;font-family:var(--disp);
+font-size:30px;font-weight:700;color:var(--gold);
+}
 .amt2{font-family:var(--disp);font-size:24px;font-weight:700;color:var(--gold)}
-.panel.top{border-color:oklch(0.86 0.13 85 / .6);transform:translateY(-12px)}
-.page{display:none}.page.on{display:block}
-@media(max-width:900px){.grid2,.grid3,.stats{grid-template-columns:1fr}
-.stat{border-right:0;border-bottom:1px solid var(--border)}.stat:last-child{border-bottom:0}
-.hero{padding:64px 24px}.hero h2{font-size:44px}.pagehead h1{font-size:36px}.tree{font-size:80px;right:16px;bottom:8px}
-.panel.top{transform:none}.hwrap{padding:12px 20px 16px}main{padding:32px 20px}}
-@media(prefers-reduced-motion:reduce){.lights{animation:none}}
-</style></head><body><canvas id="snow" aria-hidden="true"></canvas>
-<header><div class="lights"></div><div class="hwrap"><a class="brand" href="#beranda"><span class="logo hex">SL</span><span class="bname2">TURNAMEN MOBILE LEGEND SL S3<small>🎄 EDISI NATAL · SEASON 3</small></span></a><nav><a href="#beranda">Beranda</a><a href="#jadwal">Jadwal</a><a href="#klasemen">Klasemen</a><a href="#playoff">Playoff</a><a href="#peraturan">Peraturan</a><a href="#prizepool">Prize Pool</a></nav></div></header>
+.panel.top{border-color:oklch(.86 .13 85 / .6);transform:translateY(-12px)}
+.page{display:none}
+.page.on{display:block}
+.note{padding:16px;color:var(--muted);font-size:13px;line-height:1.7}
+@media(max-width:900px){
+.grid2,.grid3,.stats{grid-template-columns:1fr}
+.stat{border-right:0;border-bottom:1px solid var(--border)}
+.stat:last-child{border-bottom:0}
+.hero{padding:64px 24px}
+.hero h2{font-size:44px}
+.pagehead h1{font-size:36px}
+.tree{font-size:80px;right:16px;bottom:8px}
+.panel.top{transform:none}
+.hwrap{padding:12px 20px 16px}
+main{padding:32px 20px}
+}
+@media(prefers-reduced-motion:reduce){
+.lights{animation:none}
+html{scroll-behavior:auto}
+}
+</style>
+</head>
+
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<header>
+<div class="lights"></div>
+<div class="hwrap">
+<a class="brand" href="#beranda">
+<span class="logo hex">SL</span>
+<span class="bname2">
+TURNAMEN MOBILE LEGEND SL S3
+<small>🎄 EDISI NATAL · SEASON 3</small>
+</span>
+</a>
+<nav>
+<a href="#beranda">Beranda</a>
+<a href="#jadwal">Jadwal</a>
+<a href="#klasemen">Klasemen</a>
+<a href="#playoff">Playoff</a>
+<a href="#peraturan">Peraturan</a>
+<a href="#prizepool">Prize Pool</a>
+</nav>
+</div>
+</header>
+
 <main>
-<div class="page" data-page="beranda"><section class="hero clip-cut"><div class="blob"></div><div class="tree" aria-hidden="true">🎄</div><div class="heroin"><div class="row"><span class="tag gold">🎅 EDISI NATAL</span><span class="tag">SEASON 3</span><span class="tag">PENDAFTARAN DIBUKA</span></div><h2 class="glow">Mobile Legend<br><span class="gold">SL S3</span></h2><p class="lead">14 tim, 2 grup, satu juara. Fase grup BO3 lalu playoff double elimination hingga Grand Final BO7. Rayakan Natal di Land of Dawn! ❄️</p><div class="row mt8"><a class="btn primary" href="#jadwal">Lihat Jadwal</a><a class="btn ghost" href="#peraturan">Peraturan</a></div></div></section>
-<section class="stats"><div class="stat"><div class="statnum">14</div><div class="lbl">Tim</div></div><div class="stat"><div class="statnum">2</div><div class="lbl">Grup</div></div><div class="stat"><div class="statnum">42</div><div class="lbl">Match Grup</div></div><div class="stat"><div class="statnum">14</div><div class="lbl">Match Playoff</div></div></section>
-<section><div class="sechead"><h3>Peserta</h3><span class="muted">Nama tim akan diumumkan</span></div><div class="grid2"><div class="panel"><div class="panelhead gold">GRUP A</div><ul class="list"><li><div class="badge"><span class="hex">A1</span><span class="bname">Slot A1</span></div></li><li><div class="badge"><span class="hex">A2</span><span class="bname">Slot A2</span></div></li><li><div class="badge"><span class="hex">A3</span><span class="bname">Slot A3</span></div></li><li><div class="badge"><span class="hex">A4</span><span class="bname">Slot A4</span></div></li><li><div class="badge"><span class="hex">A5</span><span class="bname">Slot A5</span></div></li><li><div class="badge"><span class="hex">A6</span><span class="bname">Slot A6</span></div></li><li><div class="badge"><span class="hex">A7</span><span class="bname">Slot A7</span></div></li></ul></div><div class="panel"><div class="panelhead gold">GRUP B</div><ul class="list"><li><div class="badge"><span class="hex">B1</span><span class="bname">Slot B1</span></div></li><li><div class="badge"><span class="hex">B2</span><span class="bname">Slot B2</span></div></li><li><div class="badge"><span class="hex">B3</span><span class="bname">Slot B3</span></div></li><li><div class="badge"><span class="hex">B4</span><span class="bname">Slot B4</span></div></li><li><div class="badge"><span class="hex">B5</span><span class="bname">Slot B5</span></div></li><li><div class="badge"><span class="hex">B6</span><span class="bname">Slot B6</span></div></li><li><div class="badge"><span class="hex">B7</span><span class="bname">Slot B7</span></div></li></ul></div></div></section></div>
-<div class="page" data-page="jadwal"><div class="pagehead"><p class="kicker">FASE GRUP</p><h1>Jadwal</h1><p class="sub">Setiap malam 21:15–22:30, Waktu Sri Lanka (UTC+5:30). Tanggal pasti diumumkan saat technical meeting.</p></div><div class="stack"><section><div class="dayhead"><h3>Hari 1</h3><span class="tag">4 MATCH</span></div><div class="grid2"><div class="panel pad"><div class="meta"><span>G1 · GRUP A · BO3</span><span>WASIT 1</span></div><div class="vs"><div class="badge"><span class="hex">A2</span><span class="bname">Slot A2</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">A7</span><span class="bname">Slot A7</span></div></div></div><div class="panel pad"><div class="meta"><span>G2 · GRUP B · BO3</span><span>WASIT 2</span></div><div class="vs"><div class="badge"><span class="hex">B2</span><span class="bname">Slot B2</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">B7</span><span class="bname">Slot B7</span></div></div></div><div class="panel pad"><div class="meta"><span>G3 · GRUP A · BO3</span><span>WASIT 3</span></div><div class="vs"><div class="badge"><span class="hex">A5</span><span class="bname">Slot A5</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">A6</span><span class="bname">Slot A6</span></div></div></div><div class="panel pad"><div class="meta"><span>G4 · GRUP B · BO3</span><span>WASIT 4</span></div><div class="vs"><div class="badge"><span class="hex">B5</span><span class="bname">Slot B5</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">B6</span><span class="bname">Slot B6</span></div></div></div></div></section><section><div class="dayhead"><h3>Hari 2</h3><span class="tag">4 MATCH</span></div><div class="grid2"><div class="panel pad"><div class="meta"><span>G5 · GRUP A · BO3</span><span>WASIT 1</span></div><div class="vs"><div class="badge"><span class="hex">A1</span><span class="bname">Slot A1</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">A4</span><span class="bname">Slot A4</span></div></div></div><div class="panel pad"><div class="meta"><span>G6 · GRUP B · BO3</span><span>WASIT 2</span></div><div class="vs"><div class="badge"><span class="hex">B1</span><span class="bname">Slot B1</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">B4</span><span class="bname">Slot B4</span></div></div></div><div class="panel pad"><div class="meta"><span>G7 · GRUP A · BO3</span><span>WASIT 3</span></div><div class="vs"><div class="badge"><span class="hex">A3</span><span class="bname">Slot A3</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">A6</span><span class="bname">Slot A6</span></div></div></div><div class="panel pad"><div class="meta"><span>G8 · GRUP B · BO3</span><span>WASIT 4</span></div><div class="vs"><div class="badge"><span class="hex">B3</span><span class="bname">Slot B3</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">B6</span><span class="bname">Slot B6</span></div></div></div></div></section><section><div class="dayhead"><h3>Hari 3</h3><span class="tag">4 MATCH</span></div><div class="grid2"><div class="panel pad"><div class="meta"><span>G9 · GRUP A · BO3</span><span>WASIT 1</span></div><div class="vs"><div class="badge"><span class="hex">A1</span><span class="bname">Slot A1</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">A2</span><span class="bname">Slot A2</span></div></div></div><div class="panel pad"><div class="meta"><span>G10 · GRUP B · BO3</span><span>WASIT 2</span></div><div class="vs"><div class="badge"><span class="hex">B1</span><span class="bname">Slot B1</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">B2</span><span class="bname">Slot B2</span></div></div></div><div class="panel pad"><div class="meta"><span>G11 · GRUP A · BO3</span><span>WASIT 3</span></div><div class="vs"><div class="badge"><span class="hex">A5</span><span class="bname">Slot A5</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">A7</span><span class="bname">Slot A7</span></div></div></div><div class="panel pad"><div class="meta"><span>G12 · GRUP B · BO3</span><span>WASIT 4</span></div><div class="vs"><div class="badge"><span class="hex">B5</span><span class="bname">Slot B5</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">B7</span><span class="bname">Slot B7</span></div></div></div></div></section><section><div class="dayhead"><h3>Hari 4</h3><span class="tag">4 MATCH</span></div><div class="grid2"><div class="panel pad"><div class="meta"><span>G13 · GRUP A · BO3</span><span>WASIT 1</span></div><div class="vs"><div class="badge"><span class="hex">A3</span><span class="bname">Slot A3</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">A7</span><span class="bname">Slot A7</span></div></div></div><div class="panel pad"><div class="meta"><span>G14 · GRUP B · BO3</span><span>WASIT 2</span></div><div class="vs"><div class="badge"><span class="hex">B3</span><span class="bname">Slot B3</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">B7</span><span class="bname">Slot B7</span></div></div></div><div class="panel pad"><div class="meta"><span>G15 · GRUP A · BO3</span><span>WASIT 3</span></div><div class="vs"><div class="badge"><span class="hex">A4</span><span class="bname">Slot A4</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">A6</span><span class="bname">Slot A6</span></div></div></div><div class="panel pad"><div class="meta"><span>G16 · GRUP B · BO3</span><span>WASIT 4</span></div><div class="vs"><div class="badge"><span class="hex">B4</span><span class="bname">Slot B4</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">B6</span><span class="bname">Slot B6</span></div></div></div></div></section><section><div class="dayhead"><h3>Hari 5</h3><span class="tag">4 MATCH</span></div><div class="grid2"><div class="panel pad"><div class="meta"><span>G17 · GRUP A · BO3</span><span>WASIT 1</span></div><div class="vs"><div class="badge"><span class="hex">A1</span><span class="bname">Slot A1</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">A5</span><span class="bname">Slot A5</span></div></div></div><div class="panel pad"><div class="meta"><span>G18 · GRUP B · BO3</span><span>WASIT 2</span></div><div class="vs"><div class="badge"><span class="hex">B1</span><span class="bname">Slot B1</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">B5</span><span class="bname">Slot B5</span></div></div></div><div class="panel pad"><div class="meta"><span>G19 · GRUP A · BO3</span><span>WASIT 3</span></div><div class="vs"><div class="badge"><span class="hex">A2</span><span class="bname">Slot A2</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">A4</span><span class="bname">Slot A4</span></div></div></div><div class="panel pad"><div class="meta"><span>G20 · GRUP B · BO3</span><span>WASIT 4</span></div><div class="vs"><div class="badge"><span class="hex">B2</span><span class="bname">Slot B2</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">B4</span><span class="bname">Slot B4</span></div></div></div></div></section><section><div class="dayhead"><h3>Hari 6</h3><span class="tag">4 MATCH</span></div><div class="grid2"><div class="panel pad"><div class="meta"><span>G21 · GRUP A · BO3</span><span>WASIT 1</span></div><div class="vs"><div class="badge"><span class="hex">A2</span><span class="bname">Slot A2</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">A3</span><span class="bname">Slot A3</span></div></div></div><div class="panel pad"><div class="meta"><span>G22 · GRUP B · BO3</span><span>WASIT 2</span></div><div class="vs"><div class="badge"><span class="hex">B2</span><span class="bname">Slot B2</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">B3</span><span class="bname">Slot B3</span></div></div></div><div class="panel pad"><div class="meta"><span>G23 · GRUP A · BO3</span><span>WASIT 3</span></div><div class="vs"><div class="badge"><span class="hex">A6</span><span class="bname">Slot A6</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">A7</span><span class="bname">Slot A7</span></div></div></div><div class="panel pad"><div class="meta"><span>G24 · GRUP B · BO3</span><span>WASIT 4</span></div><div class="vs"><div class="badge"><span class="hex">B6</span><span class="bname">Slot B6</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">B7</span><span class="bname">Slot B7</span></div></div></div></div></section><section><div class="dayhead"><h3>Hari 7</h3><span class="tag">4 MATCH</span></div><div class="grid2"><div class="panel pad"><div class="meta"><span>G25 · GRUP A · BO3</span><span>WASIT 1</span></div><div class="vs"><div class="badge"><span class="hex">A1</span><span class="bname">Slot A1</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">A7</span><span class="bname">Slot A7</span></div></div></div><div class="panel pad"><div class="meta"><span>G26 · GRUP B · BO3</span><span>WASIT 2</span></div><div class="vs"><div class="badge"><span class="hex">B1</span><span class="bname">Slot B1</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">B7</span><span class="bname">Slot B7</span></div></div></div><div class="panel pad"><div class="meta"><span>G27 · GRUP A · BO3</span><span>WASIT 3</span></div><div class="vs"><div class="badge"><span class="hex">A4</span><span class="bname">Slot A4</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">A5</span><span class="bname">Slot A5</span></div></div></div><div class="panel pad"><div class="meta"><span>G28 · GRUP B · BO3</span><span>WASIT 4</span></div><div class="vs"><div class="badge"><span class="hex">B4</span><span class="bname">Slot B4</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">B5</span><span class="bname">Slot B5</span></div></div></div></div></section><section><div class="dayhead"><h3>Hari 8</h3><span class="tag">4 MATCH</span></div><div class="grid2"><div class="panel pad"><div class="meta"><span>G29 · GRUP A · BO3</span><span>WASIT 1</span></div><div class="vs"><div class="badge"><span class="hex">A1</span><span class="bname">Slot A1</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">A3</span><span class="bname">Slot A3</span></div></div></div><div class="panel pad"><div class="meta"><span>G30 · GRUP B · BO3</span><span>WASIT 2</span></div><div class="vs"><div class="badge"><span class="hex">B1</span><span class="bname">Slot B1</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">B3</span><span class="bname">Slot B3</span></div></div></div><div class="panel pad"><div class="meta"><span>G31 · GRUP A · BO3</span><span>WASIT 3</span></div><div class="vs"><div class="badge"><span class="hex">A2</span><span class="bname">Slot A2</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">A6</span><span class="bname">Slot A6</span></div></div></div><div class="panel pad"><div class="meta"><span>G32 · GRUP B · BO3</span><span>WASIT 4</span></div><div class="vs"><div class="badge"><span class="hex">B2</span><span class="bname">Slot B2</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">B6</span><span class="bname">Slot B6</span></div></div></div></div></section><section><div class="dayhead"><h3>Hari 9</h3><span class="tag">4 MATCH</span></div><div class="grid2"><div class="panel pad"><div class="meta"><span>G33 · GRUP A · BO3</span><span>WASIT 1</span></div><div class="vs"><div class="badge"><span class="hex">A2</span><span class="bname">Slot A2</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">A5</span><span class="bname">Slot A5</span></div></div></div><div class="panel pad"><div class="meta"><span>G34 · GRUP B · BO3</span><span>WASIT 2</span></div><div class="vs"><div class="badge"><span class="hex">B2</span><span class="bname">Slot B2</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">B5</span><span class="bname">Slot B5</span></div></div></div><div class="panel pad"><div class="meta"><span>G35 · GRUP A · BO3</span><span>WASIT 3</span></div><div class="vs"><div class="badge"><span class="hex">A3</span><span class="bname">Slot A3</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">A4</span><span class="bname">Slot A4</span></div></div></div><div class="panel pad"><div class="meta"><span>G36 · GRUP B · BO3</span><span>WASIT 4</span></div><div class="vs"><div class="badge"><span class="hex">B3</span><span class="bname">Slot B3</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">B4</span><span class="bname">Slot B4</span></div></div></div></div></section><section><div class="dayhead"><h3>Hari 10</h3><span class="tag">4 MATCH</span></div><div class="grid2"><div class="panel pad"><div class="meta"><span>G37 · GRUP A · BO3</span><span>WASIT 1</span></div><div class="vs"><div class="badge"><span class="hex">A1</span><span class="bname">Slot A1</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">A6</span><span class="bname">Slot A6</span></div></div></div><div class="panel pad"><div class="meta"><span>G38 · GRUP B · BO3</span><span>WASIT 2</span></div><div class="vs"><div class="badge"><span class="hex">B1</span><span class="bname">Slot B1</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">B6</span><span class="bname">Slot B6</span></div></div></div><div class="panel pad"><div class="meta"><span>G39 · GRUP A · BO3</span><span>WASIT 3</span></div><div class="vs"><div class="badge"><span class="hex">A4</span><span class="bname">Slot A4</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">A7</span><span class="bname">Slot A7</span></div></div></div><div class="panel pad"><div class="meta"><span>G40 · GRUP B · BO3</span><span>WASIT 4</span></div><div class="vs"><div class="badge"><span class="hex">B4</span><span class="bname">Slot B4</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">B7</span><span class="bname">Slot B7</span></div></div></div></div></section><section><div class="dayhead"><h3>Hari 11</h3><span class="tag">2 MATCH</span></div><div class="grid2"><div class="panel pad"><div class="meta"><span>G41 · GRUP A · BO3</span><span>WASIT 1</span></div><div class="vs"><div class="badge"><span class="hex">A3</span><span class="bname">Slot A3</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">A5</span><span class="bname">Slot A5</span></div></div></div><div class="panel pad"><div class="meta"><span>G42 · GRUP B · BO3</span><span>WASIT 2</span></div><div class="vs"><div class="badge"><span class="hex">B3</span><span class="bname">Slot B3</span></div><span class="vtxt">VS</span><div class="badge"><span class="hex">B5</span><span class="bname">Slot B5</span></div></div></div></div></section></div></div>
-<div class="page" data-page="klasemen"><div class="pagehead"><p class="kicker">FASE GRUP</p><h1>Klasemen</h1><p class="sub">Menang 3 poin. 4 tim teratas tiap grup lolos ke playoff.</p></div><div class="grid2"><div class="panel scroll"><div class="panelhead gold">GRUP A</div><table><thead><tr><th>#</th><th>TIM</th><th>M</th><th>W</th><th>L</th><th>+/-</th><th>PTS</th></tr></thead><tbody><tr class="q"><td class="rank gold">1</td><td><div class="badge"><span class="hex">A1</span><span class="bname">Slot A1</span></div></td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td></tr><tr class="q"><td class="rank gold">2</td><td><div class="badge"><span class="hex">A2</span><span class="bname">Slot A2</span></div></td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td></tr><tr class="q"><td class="rank gold">3</td><td><div class="badge"><span class="hex">A3</span><span class="bname">Slot A3</span></div></td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td></tr><tr class="q"><td class="rank gold">4</td><td><div class="badge"><span class="hex">A4</span><span class="bname">Slot A4</span></div></td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td></tr><tr class=""><td class="rank muted">5</td><td><div class="badge"><span class="hex">A5</span><span class="bname">Slot A5</span></div></td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td></tr><tr class=""><td class="rank muted">6</td><td><div class="badge"><span class="hex">A6</span><span class="bname">Slot A6</span></div></td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td></tr><tr class=""><td class="rank muted">7</td><td><div class="badge"><span class="hex">A7</span><span class="bname">Slot A7</span></div></td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td></tr></tbody></table></div><div class="panel scroll"><div class="panelhead gold">GRUP B</div><table><thead><tr><th>#</th><th>TIM</th><th>M</th><th>W</th><th>L</th><th>+/-</th><th>PTS</th></tr></thead><tbody><tr class="q"><td class="rank gold">1</td><td><div class="badge"><span class="hex">B1</span><span class="bname">Slot B1</span></div></td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td></tr><tr class="q"><td class="rank gold">2</td><td><div class="badge"><span class="hex">B2</span><span class="bname">Slot B2</span></div></td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td></tr><tr class="q"><td class="rank gold">3</td><td><div class="badge"><span class="hex">B3</span><span class="bname">Slot B3</span></div></td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td></tr><tr class="q"><td class="rank gold">4</td><td><div class="badge"><span class="hex">B4</span><span class="bname">Slot B4</span></div></td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td></tr><tr class=""><td class="rank muted">5</td><td><div class="badge"><span class="hex">B5</span><span class="bname">Slot B5</span></div></td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td></tr><tr class=""><td class="rank muted">6</td><td><div class="badge"><span class="hex">B6</span><span class="bname">Slot B6</span></div></td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td></tr><tr class=""><td class="rank muted">7</td><td><div class="badge"><span class="hex">B7</span><span class="bname">Slot B7</span></div></td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td><td class="muted cellnum">0</td></tr></tbody></table></div></div></div>
-<div class="page" data-page="playoff"><div class="pagehead"><p class="kicker">DOUBLE ELIMINATION</p><h1>Playoff</h1><p class="sub">8 tim terbaik (4 per grup). Kalah sekali turun ke lower bracket, kalah dua kali gugur.</p></div><div class="stack big"><section><h3 class="brk">Upper Bracket</h3><div class="bracket"><div class="col"><div class="panel minw"><div class="pfhead"><span class="muted">U1 · BO3</span><span class="muted">NORMAL BAN</span></div><div class="pf"><span class="muted">Juara 1 Grup A</span><span class="dash">—</span></div><div class="pf"><span class="muted">Peringkat 3 Grup B</span><span class="dash">—</span></div></div><div class="panel minw"><div class="pfhead"><span class="muted">U2 · BO3</span><span class="muted">NORMAL BAN</span></div><div class="pf"><span class="muted">Juara 2 Grup B</span><span class="dash">—</span></div><div class="pf"><span class="muted">Peringkat 4 Grup A</span><span class="dash">—</span></div></div><div class="panel minw"><div class="pfhead"><span class="muted">U3 · BO3</span><span class="muted">NORMAL BAN</span></div><div class="pf"><span class="muted">Juara 1 Grup B</span><span class="dash">—</span></div><div class="pf"><span class="muted">Peringkat 3 Grup A</span><span class="dash">—</span></div></div><div class="panel minw"><div class="pfhead"><span class="muted">U4 · BO3</span><span class="muted">NORMAL BAN</span></div><div class="pf"><span class="muted">Juara 2 Grup A</span><span class="dash">—</span></div><div class="pf"><span class="muted">Peringkat 4 Grup B</span><span class="dash">—</span></div></div></div><div class="col"><div class="panel minw"><div class="pfhead"><span class="muted">US1 · BO5</span><span class="gold">GLOBAL BAN</span></div><div class="pf"><span class="muted">Pemenang U1</span><span class="dash">—</span></div><div class="pf"><span class="muted">Pemenang U2</span><span class="dash">—</span></div></div><div class="panel minw"><div class="pfhead"><span class="muted">US2 · BO5</span><span class="gold">GLOBAL BAN</span></div><div class="pf"><span class="muted">Pemenang U3</span><span class="dash">—</span></div><div class="pf"><span class="muted">Pemenang U4</span><span class="dash">—</span></div></div></div><div class="col"><div class="panel minw"><div class="pfhead"><span class="muted">UF · BO5</span><span class="gold">GLOBAL BAN</span></div><div class="pf"><span class="muted">Pemenang US1</span><span class="dash">—</span></div><div class="pf"><span class="muted">Pemenang US2</span><span class="dash">—</span></div></div></div></div></section><section><h3 class="brk">Lower Bracket</h3><div class="bracket"><div class="col"><div class="panel minw"><div class="pfhead"><span class="muted">L1 · BO3</span><span class="muted">NORMAL BAN</span></div><div class="pf"><span class="muted">Kalah U1</span><span class="dash">—</span></div><div class="pf"><span class="muted">Kalah U2</span><span class="dash">—</span></div></div><div class="panel minw"><div class="pfhead"><span class="muted">L2 · BO3</span><span class="muted">NORMAL BAN</span></div><div class="pf"><span class="muted">Kalah U3</span><span class="dash">—</span></div><div class="pf"><span class="muted">Kalah U4</span><span class="dash">—</span></div></div></div><div class="col"><div class="panel minw"><div class="pfhead"><span class="muted">L3 · BO3</span><span class="muted">NORMAL BAN</span></div><div class="pf"><span class="muted">Pemenang L1</span><span class="dash">—</span></div><div class="pf"><span class="muted">Kalah US2</span><span class="dash">—</span></div></div><div class="panel minw"><div class="pfhead"><span class="muted">L4 · BO3</span><span class="muted">NORMAL BAN</span></div><div class="pf"><span class="muted">Pemenang L2</span><span class="dash">—</span></div><div class="pf"><span class="muted">Kalah US1</span><span class="dash">—</span></div></div></div><div class="col"><div class="panel minw"><div class="pfhead"><span class="muted">LS · BO3</span><span class="gold">GLOBAL BAN</span></div><div class="pf"><span class="muted">Pemenang L3</span><span class="dash">—</span></div><div class="pf"><span class="muted">Pemenang L4</span><span class="dash">—</span></div></div></div><div class="col"><div class="panel minw"><div class="pfhead"><span class="muted">LF · BO3</span><span class="gold">GLOBAL BAN</span></div><div class="pf"><span class="muted">Pemenang LS</span><span class="dash">—</span></div><div class="pf"><span class="muted">Kalah UF</span><span class="dash">—</span></div></div></div></div></section><section class="gf"><div><span class="tag gold">GRAND FINAL · BO7</span></div><div class="panel minw"><div class="pfhead"><span class="muted">GF · BO7</span><span class="gold">GLOBAL BAN</span></div><div class="pf"><span class="muted">Pemenang UF</span><span class="dash">—</span></div><div class="pf"><span class="muted">Pemenang LF</span><span class="dash">—</span></div></div></section></div></div>
-<div class="page" data-page="peraturan"><div class="pagehead"><p class="kicker">PERATURAN RESMI</p><h1>Rules Turnamen</h1><p class="sub">Seluruh tim dan pemain wajib memahami serta mematuhi peraturan TURNAMEN MOBILE LEGEND SL S3.</p></div><div class="panel"><ol class="rules"><li><span class="rn">01</span><span class="muted">No Cheat &amp; No Map Hack.</span></li><li><span class="rn">02</span><span class="muted">Pemain harus sesuai dengan data yang didaftarkan.</span></li><li><span class="rn">03</span><span class="muted">Masing-masing tim hanya boleh pause 2 kali dalam 1 game. Pause pertama maksimal 5 menit dan pause kedua maksimal 4 menit. Jarak antara kedua pause minimal 5 menit.</span></li><li><span class="rn">04</span><span class="muted">Dilarang chat in-game.</span></li><li><span class="rn">05</span><span class="muted">Hanya diperbolehkan taunting recall dan emote.</span></li><li><span class="rn">06</span><span class="muted">Masalah jaringan dan keterlambatan menjadi tanggung jawab tim masing-masing.</span></li><li><span class="rn">07</span><span class="muted">Venue online, bebas di mana saja.</span></li><li><span class="rn">08</span><span class="muted">Maksimal dispensasi keterlambatan masuk lobby 10 menit. Melewati batas waktu, lawan menang WO.</span></li><li><span class="rn">09</span><span class="muted">Jika poin klasemen pada batas kelolosan imbang, diadakan rematch antara kedua tim (BO1).</span></li><li><span class="rn">10</span><span class="muted">Tidak ada permintaan perubahan jadwal dengan alasan apa pun. Pastikan membawa cadangan dan pemain tersedia pada jam pertandingan.</span></li><li><span class="rn">11</span><span class="muted">Pembatalan pendaftaran tidak diterima. Tim tetap harus membayar biaya pendaftaran normal.</span></li><li><span class="rn">12</span><span class="muted">Pergantian pemain dan nickname terakhir saat technical meeting. Setelah itu, pergantian harus dikonfirmasi kepada wasit atau panitia.</span></li><li><span class="rn">13</span><span class="muted">Dilarang bermain menggunakan nickname yang berbeda dari data pendaftaran sebelum konfirmasi kepada wasit atau panitia.</span></li><li><span class="rn">14</span><span class="muted">Jika jaringan tidak stabil sebelum menit 5, pertandingan dapat diulang dengan persetujuan lawan dan wasit, menggunakan draft hero yang sama persis.</span></li><li><span class="rn">15</span><span class="muted">Untuk meminta pertandingan ulang, ajukan pause terlebih dahulu lalu sampaikan permintaan kepada wasit.</span></li><li><span class="rn">16</span><span class="muted">Fase grup menggunakan NORMAL BAN.</span></li><li><span class="rn">17</span><span class="muted">Perempat final upper bracket dan Lower Babak 1–2 menggunakan NORMAL BAN.</span></li><li><span class="rn">18</span><span class="muted">Upper Semifinal, Upper Final, Lower Semifinal, Lower Final dan Grand Final menggunakan GLOBAL BAN.</span></li><li><span class="rn">19</span><span class="muted">GLOBAL BAN: hero yang sudah dipakai oleh tim sendiri maupun lawan tidak boleh digunakan kembali pada game berikutnya dalam seri yang sama. Contoh: Zilong yang dipakai pada game 1 tidak dapat digunakan kedua tim pada game 2 dan 3.</span></li><li><span class="rn">20</span><span class="muted">Keputusan wasit dan panitia mutlak.</span></li></ol></div></div>
-<div class="page" data-page="prizepool"><div class="pagehead"><p class="kicker">HADIAH RESMI</p><h1>Prize Pool</h1><p class="sub">Nominal hadiah akan diumumkan oleh panitia. 🎁</p></div><div class="grid3"><div class="panel center p8 top"><div class="hex big">1</div><h3 class="up">Juara 1</h3><div class="amt">TBA</div></div><div class="panel center p8"><div class="hex big">2</div><h3 class="up">Juara 2</h3><div class="amt">TBA</div></div><div class="panel center p8"><div class="hex big">3</div><h3 class="up">Juara 3</h3><div class="amt">TBA</div></div></div><div class="grid2 mt5"><div class="panel between p6"><span class="up">MVP Turnamen</span><span class="amt2">TBA</span></div><div class="panel between p6"><span class="up">Savage Terbanyak</span><span class="amt2">TBA</span></div></div></div>
+
+<!-- BERANDA -->
+<div class="page" data-page="beranda">
+
+<section class="hero clip-cut">
+<div class="blob"></div>
+<div class="tree" aria-hidden="true">🎄</div>
+<div class="heroin">
+<div class="row">
+<span class="tag gold">🎅 EDISI NATAL</span>
+<span class="tag">SEASON 3</span>
+<span class="tag">PENDAFTARAN DIBUKA</span>
+</div>
+
+<h2 class="glow">Mobile Legend<br><span class="gold">SL S3</span></h2>
+
+<p class="lead">
+10 tim, 2 grup, satu juara. Fase grup BO3 lalu playoff double elimination hingga Grand Final BO7. Rayakan Natal di Land of Dawn! ❄️
+</p>
+
+<div class="row mt8">
+<a class="btn primary" href="#jadwal">Lihat Jadwal</a>
+<a class="btn ghost" href="#peraturan">Peraturan</a>
+</div>
+</div>
+</section>
+
+<section class="stats">
+<div class="stat"><div class="statnum">10</div><div class="lbl">Tim</div></div>
+<div class="stat"><div class="statnum">2</div><div class="lbl">Grup</div></div>
+<div class="stat"><div class="statnum">20</div><div class="lbl">Match Grup</div></div>
+<div class="stat"><div class="statnum">14</div><div class="lbl">Match Playoff</div></div>
+</section>
+
+<section>
+<div class="sechead">
+<h3>Peserta Turnamen</h3>
+<span class="muted">10 Slot Tim</span>
+</div>
+
+<div class="grid2">
+<div class="panel">
+<div class="panelhead gold">GRUP A</div>
+<ul class="list" id="teams-a"></ul>
+</div>
+<div class="panel">
+<div class="panelhead gold">GRUP B</div>
+<ul class="list" id="teams-b"></ul>
+</div>
+</div>
+</section>
+</div>
+
+<!-- JADWAL -->
+<div class="page" data-page="jadwal">
+<div class="pagehead">
+<p class="kicker">FASE GRUP</p>
+<h1>Jadwal</h1>
+<p class="sub">
+10 tim · 2 grup · 5 hari pertandingan. Setiap malam pukul 21:15–22:30, Waktu Sri Lanka (UTC+5:30). Tanggal pasti diumumkan saat technical meeting.
+</p>
+</div>
+
+<div class="stack" id="schedule-days"></div>
+</div>
+
+<!-- KLASEMEN -->
+<div class="page" data-page="klasemen">
+<div class="pagehead">
+<p class="kicker">FASE GRUP</p>
+<h1>Klasemen</h1>
+<p class="sub">
+Menang 3 poin. Kalah 0 poin. Empat tim teratas dari setiap grup lolos ke playoff.
+</p>
+</div>
+
+<div class="grid2">
+<div class="panel scroll">
+<div class="panelhead gold">GRUP A</div>
+<table>
+<thead>
+<tr>
+<th>#</th><th>TIM</th><th>M</th><th>W</th><th>L</th><th>+/-</th><th>PTS</th>
+</tr>
+</thead>
+<tbody id="standings-a"></tbody>
+</table>
+</div>
+
+<div class="panel scroll">
+<div class="panelhead gold">GRUP B</div>
+<table>
+<thead>
+<tr>
+<th>#</th><th>TIM</th><th>M</th><th>W</th><th>L</th><th>+/-</th><th>PTS</th>
+</tr>
+</thead>
+<tbody id="standings-b"></tbody>
+</table>
+</div>
+</div>
+
+<p class="note">
+Keterangan: M = Main, W = Menang, L = Kalah, +/- = Selisih game, PTS = Poin. Data awal seluruh tim adalah 0 dan akan diperbarui setelah pertandingan.
+</p>
+</div>
+
+<!-- PLAYOFF -->
+<div class="page" data-page="playoff">
+<div class="pagehead">
+<p class="kicker">DOUBLE ELIMINATION</p>
+<h1>Playoff</h1>
+<p class="sub">
+8 tim terbaik (4 per grup). Kalah sekali turun ke lower bracket, kalah dua kali gugur.
+</p>
+</div>
+
+<div class="stack big">
+
+<section>
+<h3 class="brk">Upper Bracket</h3>
+<div class="bracket">
+
+<div class="col">
+<div class="panel minw">
+<div class="pfhead"><span>U1 · BO3</span><span class="muted">NORMAL BAN</span></div>
+<div class="pf"><span>Juara 1 Grup A</span><span class="dash">—</span></div>
+<div class="pf"><span>Peringkat 3 Grup B</span><span class="dash">—</span></div>
+</div>
+
+<div class="panel minw">
+<div class="pfhead"><span>U2 · BO3</span><span class="muted">NORMAL BAN</span></div>
+<div class="pf"><span>Juara 2 Grup B</span><span class="dash">—</span></div>
+<div class="pf"><span>Peringkat 4 Grup A</span><span class="dash">—</span></div>
+</div>
+
+<div class="panel minw">
+<div class="pfhead"><span>U3 · BO3</span><span class="muted">NORMAL BAN</span></div>
+<div class="pf"><span>Juara 1 Grup B</span><span class="dash">—</span></div>
+<div class="pf"><span>Peringkat 3 Grup A</span><span class="dash">—</span></div>
+</div>
+
+<div class="panel minw">
+<div class="pfhead"><span>U4 · BO3</span><span class="muted">NORMAL BAN</span></div>
+<div class="pf"><span>Juara 2 Grup A</span><span class="dash">—</span></div>
+<div class="pf"><span>Peringkat 4 Grup B</span><span class="dash">—</span></div>
+</div>
+</div>
+
+<div class="col">
+<div class="panel minw">
+<div class="pfhead"><span>US1 · BO5</span><span class="gold">GLOBAL BAN</span></div>
+<div class="pf"><span>Pemenang U1</span><span class="dash">—</span></div>
+<div class="pf"><span>Pemenang U2</span><span class="dash">—</span></div>
+</div>
+
+<div class="panel minw">
+<div class="pfhead"><span>US2 · BO5</span><span class="gold">GLOBAL BAN</span></div>
+<div class="pf"><span>Pemenang U3</span><span class="dash">—</span></div>
+<div class="pf"><span>Pemenang U4</span><span class="dash">—</span></div>
+</div>
+</div>
+
+<div class="col">
+<div class="panel minw">
+<div class="pfhead"><span>UF · BO5</span><span class="gold">GLOBAL BAN</span></div>
+<div class="pf"><span>Pemenang US1</span><span class="dash">—</span></div>
+<div class="pf"><span>Pemenang US2</span><span class="dash">—</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<h3 class="brk">Lower Bracket</h3>
+<div class="bracket">
+
+<div class="col">
+<div class="panel minw">
+<div class="pfhead"><span>L1 · BO3</span><span class="muted">NORMAL BAN</span></div>
+<div class="pf"><span>Kalah U1</span><span class="dash">—</span></div>
+<div class="pf"><span>Kalah U2</span><span class="dash">—</span></div>
+</div>
+
+<div class="panel minw">
+<div class="pfhead"><span>L2 · BO3</span><span class="muted">NORMAL BAN</span></div>
+<div class="pf"><span>Kalah U3</span><span class="dash">—</span></div>
+<div class="pf"><span>Kalah U4</span><span class="dash">—</span></div>
+</div>
+</div>
+
+<div class="col">
+<div class="panel minw">
+<div class="pfhead"><span>L3 · BO3</span><span class="gold">GLOBAL BAN</span></div>
+<div class="pf"><span>Pemenang L1</span><span class="dash">—</span></div>
+<div class="pf"><span>Kalah US2</span><span class="dash">—</span></div>
+</div>
+
+<div class="panel minw">
+<div class="pfhead"><span>L4 · BO3</span><span class="gold">GLOBAL BAN</span></div>
+<div class="pf"><span>Pemenang L2</span><span class="dash">—</span></div>
+<div class="pf"><span>Kalah US1</span><span class="dash">—</span></div>
+</div>
+</div>
+
+<div class="col">
+<div class="panel minw">
+<div class="pfhead"><span>LS · BO3</span><span class="gold">GLOBAL BAN</span></div>
+<div class="pf"><span>Pemenang L3</span><span class="dash">—</span></div>
+<div class="pf"><span>Pemenang L4</span><span class="dash">—</span></div>
+</div>
+</div>
+
+<div class="col">
+<div class="panel minw">
+<div class="pfhead"><span>LF · BO3</span><span class="gold">GLOBAL BAN</span></div>
+<div class="pf"><span>Pemenang LS</span><span class="dash">—</span></div>
+<div class="pf"><span>Kalah UF</span><span class="dash">—</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="gf">
+<span class="tag gold">GRAND FINAL · BO7</span>
+<div class="panel minw">
+<div class="pfhead"><span>GF · BO7</span><span class="gold">GLOBAL BAN</span></div>
+<div class="pf"><span>Pemenang UF</span><span class="dash">—</span></div>
+<div class="pf"><span>Pemenang LF</span><span class="dash">—</span></div>
+</div>
+</section>
+
+</div>
+</div>
+
+<!-- PERATURAN -->
+<div class="page" data-page="peraturan">
+<div class="pagehead">
+<p class="kicker">PERATURAN RESMI</p>
+<h1>Rules Turnamen</h1>
+<p class="sub">
+Seluruh tim dan pemain wajib memahami serta mematuhi peraturan TURNAMEN MOBILE LEGEND SL S3.
+</p>
+</div>
+
+<div class="panel">
+<ol class="rules">
+<li><span class="rn">01</span><span class="muted">No Cheat &amp; No Map Hack.</span></li>
+<li><span class="rn">02</span><span class="muted">Pemain harus sesuai dengan data yang didaftarkan.</span></li>
+<li><span class="rn">03</span><span class="muted">Masing-masing tim hanya boleh pause 2 kali dalam 1 game. Pause pertama maksimal 5 menit dan pause kedua maksimal 4 menit. Jarak antara kedua pause minimal 5 menit.</span></li>
+<li><span class="rn">04</span><span class="muted">Dilarang chat in-game.</span></li>
+<li><span class="rn">05</span><span class="muted">Hanya diperbolehkan taunting recall dan emote.</span></li>
+<li><span class="rn">06</span><span class="muted">Masalah jaringan dan keterlambatan menjadi tanggung jawab tim masing-masing.</span></li>
+<li><span class="rn">07</span><span class="muted">Venue online, bebas di mana saja.</span></li>
+<li><span class="rn">08</span><span class="muted">Maksimal dispensasi keterlambatan masuk lobby 10 menit. Melewati batas waktu, lawan menang WO.</span></li>
+<li><span class="rn">09</span><span class="muted">Jika poin klasemen pada batas kelolosan imbang, diadakan rematch antara kedua tim (BO1).</span></li>
+<li><span class="rn">10</span><span class="muted">Tidak ada permintaan perubahan jadwal dengan alasan apa pun. Pastikan membawa cadangan dan pemain tersedia pada jam pertandingan.</span></li>
+<li><span class="rn">11</span><span class="muted">Pembatalan pendaftaran tidak diterima. Tim tetap harus membayar biaya pendaftaran normal.</span></li>
+<li><span class="rn">12</span><span class="muted">Pergantian pemain dan nickname terakhir saat technical meeting. Setelah itu, pergantian harus dikonfirmasi kepada wasit atau panitia.</span></li>
+<li><span class="rn">13</span><span class="muted">Dilarang bermain menggunakan nickname yang berbeda dari data pendaftaran sebelum konfirmasi kepada wasit atau panitia.</span></li>
+<li><span class="rn">14</span><span class="muted">Jika jaringan tidak stabil sebelum menit 5, pertandingan dapat diulang dengan persetujuan lawan dan wasit, menggunakan draft hero yang sama persis.</span></li>
+<li><span class="rn">15</span><span class="muted">Untuk meminta pertandingan ulang, ajukan pause terlebih dahulu lalu sampaikan permintaan kepada wasit.</span></li>
+<li><span class="rn">16</span><span class="muted">Fase grup menggunakan NORMAL BAN.</span></li>
+<li><span class="rn">17</span><span class="muted">Perempat final upper bracket dan Lower Babak 1–2 menggunakan NORMAL BAN.</span></li>
+<li><span class="rn">18</span><span class="muted">Upper Semifinal, Upper Final, Lower Semifinal, Lower Final dan Grand Final menggunakan GLOBAL BAN.</span></li>
+<li><span class="rn">19</span><span class="muted">GLOBAL BAN: hero yang sudah dipakai oleh tim sendiri maupun lawan tidak boleh digunakan kembali pada game berikutnya dalam seri yang sama.</span></li>
+<li><span class="rn">20</span><span class="muted">Keputusan wasit dan panitia mutlak.</span></li>
+</ol>
+</div>
+</div>
+
+<!-- PRIZE POOL -->
+<div class="page" data-page="prizepool">
+<div class="pagehead">
+<p class="kicker">HADIAH RESMI</p>
+<h1>Prize Pool</h1>
+<p class="sub">Nominal hadiah akan diumumkan oleh panitia. 🎁</p>
+</div>
+
+<div class="grid3">
+<div class="panel center p8 top">
+<div class="hex big">1</div>
+<h3 class="up">Juara 1</h3>
+<div class="amt">TBA</div>
+</div>
+
+<div class="panel center p8">
+<div class="hex big">2</div>
+<h3 class="up">Juara 2</h3>
+<div class="amt">TBA</div>
+</div>
+
+<div class="panel center p8">
+<div class="hex big">3</div>
+<h3 class="up">Juara 3</h3>
+<div class="amt">TBA</div>
+</div>
+</div>
+
+<div class="grid2 mt5">
+<div class="panel between p6">
+<span class="up">MVP Turnamen</span>
+<span class="amt2">TBA</span>
+</div>
+<div class="panel between p6">
+<span class="up">Savage Terbanyak</span>
+<span class="amt2">TBA</span>
+</div>
+</div>
+</div>
+
 </main>
-<footer>🎄 TURNAMEN MOBILE LEGEND SL S3 — SEASON 3 · SELAMAT NATAL 🎄</footer><script>
-const pages=[...document.querySelectorAll('.page')],links=[...document.querySelectorAll('nav a')];
-function show(){const id=(location.hash||'#beranda').slice(1);const ok=pages.some(p=>p.dataset.page===id)?id:'beranda';
+
+<footer>
+🎄 TURNAMEN MOBILE LEGEND SL S3 — SEASON 3 · SELAMAT NATAL 🎄
+</footer>
+
+<script>
+// NAVIGASI HALAMAN
+const pages=[...document.querySelectorAll('.page')];
+const links=[...document.querySelectorAll('nav a')];
+
+function show(){
+const id=(location.hash||'#beranda').slice(1);
+const ok=pages.some(p=>p.dataset.page===id)?id:'beranda';
+
 pages.forEach(p=>p.classList.toggle('on',p.dataset.page===ok));
-links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+ok));window.scrollTo(0,0);}
-window.addEventListener('hashchange',show);show();
-(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-const c=document.getElementById('snow'),x=c.getContext('2d');let W,H,f=[];
-function rs(){W=c.width=innerWidth;H=c.height=innerHeight;}rs();addEventListener('resize',rs);
+links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+ok));
+
+window.scrollTo(0,0);
+}
+
+window.addEventListener('hashchange',show);
+show();
+
+
+// DATA PESERTA
+const teamsA=['A1','A2','A3','A4','A5'];
+const teamsB=['B1','B2','B3','B4','B5'];
+
+function renderTeams(teams,target){
+document.getElementById(target).innerHTML=teams.map(t=>`
+<li>
+<div class="badge">
+<span class="hex">${t}</span>
+<span class="bname">Slot ${t}</span>
+</div>
+</li>
+`).join('');
+}
+
+renderTeams(teamsA,'teams-a');
+renderTeams(teamsB,'teams-b');
+
+
+// JADWAL ROUND ROBIN
+// Setiap tim bertemu satu kali dengan semua lawan dalam grup.
+// Setiap hari 2 pertandingan per grup.
+// Setiap tim mendapat 1 kali bye.
+
+const fixtures=[
+[
+['A2','A5'],
+['B2','B5'],
+['A3','A4'],
+['B3','B4']
+],
+[
+['A1','A5'],
+['B1','B5'],
+['A2','A3'],
+['B2','B3']
+],
+[
+['A1','A4'],
+['B1','B4'],
+['A5','A3'],
+['B5','B3']
+],
+[
+['A1','A3'],
+['B1','B3'],
+['A4','A2'],
+['B4','B2']
+],
+[
+['A1','A2'],
+['B1','B2'],
+['A4','A5'],
+['B4','B5']
+]
+];
+
+const schedule=document.getElementById('schedule-days');
+
+schedule.innerHTML=fixtures.map((day,index)=>`
+<section>
+<div class="dayhead">
+<h3>Hari ${index+1}</h3>
+<span class="tag">4 MATCH</span>
+</div>
+
+<div class="grid2">
+${day.map((match,i)=>`
+<div class="panel pad">
+<div class="meta">
+<span>G${index*4+i+1} · GRUP ${match[0][0]} · BO3</span>
+<span>WASIT ${i+1}</span>
+</div>
+
+<div class="vs">
+<div class="badge">
+<span class="hex">${match[0]}</span>
+<span class="bname">Slot ${match[0]}</span>
+</div>
+
+<span class="vtxt">VS</span>
+
+<div class="badge">
+<span class="hex">${match[1]}</span>
+<span class="bname">Slot ${match[1]}</span>
+</div>
+</div>
+</div>
+`).join('')}
+</div>
+
+</section>
+`).join('');
+
+
+// KLASEMEN
+function renderStandings(teams,target){
+document.getElementById(target).innerHTML=teams.map((t,i)=>`
+<tr class="${i<4?'q':''}">
+<td class="rank ${i<4?'gold':'muted'}">${i+1}</td>
+<td>
+<div class="badge">
+<span class="hex">${t}</span>
+<span class="bname">Slot ${t}</span>
+</div>
+</td>
+<td class="muted cellnum">0</td>
+<td class="muted cellnum">0</td>
+<td class="muted cellnum">0</td>
+<td class="muted cellnum">0</td>
+<td class="muted cellnum">0</td>
+</tr>
+`).join('');
+}
+
+renderStandings(teamsA,'standings-a');
+renderStandings(teamsB,'standings-b');
+
+
+// ANIMASI SALJU NATAL
+(function(){
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+
+const c=document.getElementById('snow');
+const x=c.getContext('2d');
+let W,H,f=[];
+
+function rs(){
+W=c.width=innerWidth;
+H=c.height=innerHeight;
+}
+
+rs();
+addEventListener('resize',rs);
+
 const n=Math.min(90,Math.floor(innerWidth/14));
-for(let i=0;i<n;i++)f.push({x:Math.random()*W,y:Math.random()*H,r:1+Math.random()*3,s:.4+Math.random()*1.2,d:Math.random()*6});
-let t=0;(function loop(){t+=.01;x.clearRect(0,0,W,H);x.fillStyle='rgba(255,255,255,.85)';
-for(const p of f){p.y+=p.s;p.x+=Math.sin(t+p.d)*.5;if(p.y>H+5){p.y=-5;p.x=Math.random()*W;}
-x.beginPath();x.arc(p.x,p.y,p.r,0,6.283);x.fill();}requestAnimationFrame(loop);})();})();
-</script></body></html>
+
+for(let i=0;i<n;i++){
+f.push({
+x:Math.random()*W,
+y:Math.random()*H,
+r:1+Math.random()*3,
+s:.4+Math.random()*1.2,
+d:Math.random()*6
+});
+}
+
+let t=0;
+
+(function loop(){
+t+=.01;
+x.clearRect(0,0,W,H);
+x.fillStyle='rgba(255,255,255,.85)';
+
+for(const p of f){
+p.y+=p.s;
+p.x+=Math.sin(t+p.d)*.5;
+
+if(p.y>H+5){
+p.y=-5;
+p.x=Math.random()*W;
+}
+
+x.beginPath();
+x.arc(p.x,p.y,p.r,0,6.283);
+x.fill();
+}
+
+requestAnimationFrame(loop);
+})();
+})();
+</script>
+
+</body>
+</html>
