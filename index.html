@@ -1,827 +1,254 @@
-
 <!DOCTYPE html>
-<html lang="id">
-<head>
-<meta charset="UTF-8">
+<html lang="id"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>TURNAMEN MOBILE LEGEND SL S3 · Edisi Natal</title>
-<meta name="description" content="Website resmi Turnamen Mobile Legend SL S3 Edisi Natal. Jadwal, klasemen, playoff, peraturan dan prize pool.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oxanium:wght@500;600;700;800&display=swap" rel="stylesheet">
-
+<title>MLBB Christmas Cup 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{
---bg:oklch(.14 .04 160);
---fg:oklch(.97 .01 90);
---card:oklch(.19 .05 160);
---primary:oklch(.55 .22 27);
---primary-fg:oklch(.98 .01 90);
---secondary:oklch(.25 .07 160);
---muted:oklch(.78 .04 130);
---border:oklch(.34 .07 150);
---gold:oklch(.86 .13 85);
---red:oklch(.62 .22 27);
---disp:"Oxanium",system-ui,sans-serif;
---sans:"Inter",system-ui,sans-serif;
-color-scheme:dark;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:100px}
-body{
-background:var(--bg);
-color:var(--fg);
-font-family:var(--sans);
-min-height:100vh;
-background-image:
-radial-gradient(ellipse at 85% -10%,oklch(.4 .16 27 / .35),transparent 55%),
-radial-gradient(ellipse at 0% 100%,oklch(.38 .12 150 / .4),transparent 55%);
-background-attachment:fixed;
-}
-a{color:inherit;text-decoration:none}
-ul,ol{list-style:none}
-.hex{
-clip-path:polygon(15% 0,85% 0,100% 50%,85% 100%,15% 100%,0 50%);
-}
-.clip-cut{
-clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px));
-}
-.glow{text-shadow:0 0 30px oklch(.62 .22 27 / .6)}
-.gold{color:var(--gold)}
-.muted{color:var(--muted)}
-#snow{
-position:fixed;inset:0;width:100%;height:100%;
-pointer-events:none;z-index:50;
-}
-.lights{
-height:14px;
-background:
-radial-gradient(circle at 10px 7px,var(--red) 0 4px,transparent 5px) 0 0/40px 14px,
-radial-gradient(circle at 30px 7px,oklch(.8 .2 145) 0 4px,transparent 5px) 0 0/40px 14px;
-animation:tw 2s steps(2) infinite;
-}
-@keyframes tw{50%{opacity:.55}}
-header{
-position:sticky;top:0;z-index:20;
-border-bottom:1px solid var(--border);
-background:oklch(.14 .04 160 / .92);
-backdrop-filter:blur(12px);
-}
-.hwrap{
-max-width:1152px;margin:auto;
-display:flex;flex-direction:column;gap:12px;
-padding:12px 32px 16px;
-}
-.brand{display:flex;align-items:center;gap:12px}
-.logo{
-display:grid;place-items:center;width:40px;height:40px;
-background:var(--primary);font-family:var(--disp);
-font-size:18px;font-weight:800;color:var(--primary-fg);
-}
-.bname2{
-font-family:var(--disp);font-size:13px;
-font-weight:700;letter-spacing:.05em;line-height:1.25;
-}
-.bname2 small{
-display:block;font-size:10px;letter-spacing:.3em;color:var(--gold);
-}
-nav{display:flex;gap:4px;overflow-x:auto;margin:0 -4px}
-nav a{
-white-space:nowrap;padding:8px 12px;
-font-family:var(--disp);font-size:12px;font-weight:600;
-text-transform:uppercase;letter-spacing:.1em;color:var(--muted);
-}
-nav a:hover{color:var(--fg)}
-nav a.on{background:var(--primary);color:var(--primary-fg)}
-main{max-width:1152px;margin:auto;padding:48px 32px}
-footer{
-border-top:1px solid var(--border);padding:32px;
-text-align:center;font-family:var(--disp);
-font-size:12px;letter-spacing:.3em;color:var(--muted);
-}
-.panel{
-border:1px solid var(--border);
-background:oklch(.19 .05 160 / .85);
-}
-.panelhead{
-border-bottom:1px solid var(--border);padding:12px 20px;
-font-family:var(--disp);font-size:13px;
-font-weight:700;letter-spacing:.3em;
-}
-.list li{border-bottom:1px solid var(--border);padding:12px 20px}
-.list li:last-child{border-bottom:0}
-.badge{display:flex;align-items:center;gap:12px;min-width:0}
-.badge .hex{
-display:grid;place-items:center;width:40px;height:40px;
-flex:none;background:var(--secondary);
-font-family:var(--disp);font-size:13px;
-font-weight:700;color:var(--gold);
-}
-.bname{
-font-weight:600;color:var(--muted);
-overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
-}
-.tag{
-display:inline-block;border:1px solid var(--border);
-padding:2px 8px;font-family:var(--disp);
-font-size:11px;font-weight:600;letter-spacing:.1em;color:var(--muted);
-}
-.tag.gold{border-color:oklch(.86 .13 85 / .5);color:var(--gold)}
-.kicker{
-font-family:var(--disp);font-size:12px;
-font-weight:600;letter-spacing:.35em;color:var(--gold);
-}
-.pagehead{margin-bottom:40px}
-.pagehead h1{
-font-family:var(--disp);font-size:56px;font-weight:700;
-text-transform:uppercase;line-height:1;letter-spacing:-.02em;margin-top:8px;
-}
-.sub{max-width:672px;color:var(--muted);margin-top:16px}
-.hero{
-position:relative;overflow:hidden;
-border:1px solid var(--border);
-background:oklch(.19 .05 160 / .6);
-padding:96px 48px;
-}
-.blob{
-position:absolute;right:-96px;top:-96px;
-width:384px;height:384px;border-radius:50%;
-background:oklch(.55 .22 27 / .25);filter:blur(64px);
-}
-.tree{position:absolute;right:48px;bottom:24px;font-size:140px;line-height:1;opacity:.9}
-.heroin{position:relative;max-width:768px}
-.hero h2{
-font-family:var(--disp);font-size:72px;font-weight:800;
-text-transform:uppercase;line-height:.95;letter-spacing:-.02em;margin-top:24px;
-}
-.lead{max-width:576px;font-size:18px;color:var(--muted);margin-top:24px}
-.row{display:flex;flex-wrap:wrap;gap:8px}
-.mt8{margin-top:32px;gap:12px}
-.btn{
-display:inline-block;padding:12px 24px;
-font-family:var(--disp);font-size:13px;font-weight:700;
-text-transform:uppercase;letter-spacing:.1em;
-}
-.btn.primary{background:var(--primary);color:var(--primary-fg)}
-.btn.ghost{border:1px solid var(--border)}
-.btn.ghost:hover{background:var(--secondary)}
-.stats{
-display:grid;grid-template-columns:repeat(4,1fr);
-border:1px solid var(--border);margin-top:64px;
-}
-.stat{padding:24px;border-right:1px solid var(--border)}
-.stat:last-child{border-right:0}
-.statnum{
-font-family:var(--disp);font-size:36px;
-font-weight:700;color:var(--gold);
-}
-.lbl{
-margin-top:4px;font-family:var(--disp);
-font-size:12px;text-transform:uppercase;
-letter-spacing:.25em;color:var(--muted);
-}
-.sechead{
-display:flex;align-items:flex-end;justify-content:space-between;
-gap:16px;margin:48px 0 24px;
-}
-.sechead h3{
-font-family:var(--disp);font-size:24px;
-font-weight:700;text-transform:uppercase;
-}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.mt5{margin-top:20px}
-.stack>*+*{margin-top:32px}
-.stack.big>*+*{margin-top:48px}
-.dayhead{display:flex;align-items:center;gap:12px;margin-bottom:12px}
-.dayhead h3{
-font-family:var(--disp);font-size:18px;
-font-weight:700;text-transform:uppercase;letter-spacing:.1em;
-}
-.pad{padding:16px}
-.p6{padding:24px}
-.p8{padding:32px}
-.meta{
-display:flex;justify-content:space-between;
-font-family:var(--disp);font-size:11px;
-letter-spacing:.1em;color:var(--muted);margin-bottom:12px;
-}
-.vs{
-display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
-align-items:center;gap:12px;
-}
-.vtxt{font-family:var(--disp);font-size:14px;font-weight:700;color:var(--red)}
-table{width:100%;border-collapse:collapse;font-size:14px}
-th{
-font-family:var(--disp);font-size:11px;letter-spacing:.1em;
-color:var(--muted);text-align:left;padding:8px 12px;
-border-bottom:1px solid var(--border);
-}
-td{padding:8px 12px;border-bottom:1px solid var(--border)}
-tbody tr:last-child td{border-bottom:0}
-tr.q{background:oklch(.55 .22 27 / .08)}
-.rank{font-family:var(--disp);font-weight:700}
-.cellnum{font-variant-numeric:tabular-nums}
-.scroll{overflow-x:auto}
-.brk{
-font-family:var(--disp);font-size:18px;font-weight:700;
-text-transform:uppercase;letter-spacing:.1em;margin-bottom:16px;
-}
-.bracket{display:flex;gap:20px;overflow-x:auto;padding-bottom:12px}
-.col{display:flex;flex-direction:column;justify-content:space-around;gap:16px}
-.minw{min-width:240px}
-.pfhead{
-display:flex;justify-content:space-between;
-border-bottom:1px solid var(--border);
-padding:8px 12px;font-family:var(--disp);
-font-size:11px;letter-spacing:.1em;
-}
-.pf{
-display:flex;justify-content:space-between;
-border-bottom:1px solid var(--border);padding:10px 12px;font-size:14px;
-}
-.pf:last-child{border-bottom:0}
-.dash{font-family:var(--disp)}
-.gf{max-width:448px;margin:0 auto;text-align:center}
-.gf .panel{margin-top:16px;text-align:left}
-.rules li{
-display:grid;grid-template-columns:48px minmax(0,1fr);
-gap:12px;padding:16px 20px;border-bottom:1px solid var(--border);
-}
-.rules li:last-child{border-bottom:0}
-.rn{font-family:var(--disp);font-size:18px;font-weight:700;color:var(--red)}
-.center{text-align:center}
-.between{display:flex;align-items:center;justify-content:space-between}
-.hex.big{
-width:56px;height:56px;display:grid;place-items:center;
-background:var(--secondary);font-family:var(--disp);
-font-size:24px;font-weight:800;color:var(--gold);margin:0 auto;
-}
-.up{
-font-family:var(--disp);font-size:20px;
-font-weight:700;text-transform:uppercase;letter-spacing:.1em;
-}
-.amt{
-margin-top:8px;font-family:var(--disp);
-font-size:30px;font-weight:700;color:var(--gold);
-}
-.amt2{font-family:var(--disp);font-size:24px;font-weight:700;color:var(--gold)}
-.panel.top{border-color:oklch(.86 .13 85 / .6);transform:translateY(-12px)}
-.page{display:none}
-.page.on{display:block}
-.note{padding:16px;color:var(--muted);font-size:13px;line-height:1.7}
-@media(max-width:900px){
-.grid2,.grid3,.stats{grid-template-columns:1fr}
-.stat{border-right:0;border-bottom:1px solid var(--border)}
-.stat:last-child{border-bottom:0}
-.hero{padding:64px 24px}
-.hero h2{font-size:44px}
-.pagehead h1{font-size:36px}
-.tree{font-size:80px;right:16px;bottom:8px}
-.panel.top{transform:none}
-.hwrap{padding:12px 20px 16px}
-main{padding:32px 20px}
-}
-@media(prefers-reduced-motion:reduce){
-.lights{animation:none}
-html{scroll-behavior:auto}
-}
-</style>
-</head>
+:root{color-scheme:dark;--bg:#07170f;--card:#0f2a1c;--card2:#143824;--red:#c8323c;--gold:#e9c46a;--snow:#f4f8f5;--mut:#9db5a6;--line:#2c5a40;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:radial-gradient(1200px 600px at 50% -100px,#1d5a3a 0,var(--bg) 70%);color:var(--snow);font:400 15px/1.5 Poppins,system-ui,sans-serif;min-height:100vh}
+#snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.f{position:absolute;top:-20px;color:#fff;opacity:.7;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) translateX(40px)}}
+@media(prefers-reduced-motion:reduce){.f{display:none}}
+main{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:0 16px 60px}
+header{text-align:center;padding:46px 10px 24px}
+.lights{height:10px;margin:0 auto 22px;max-width:700px;background:radial-gradient(circle,var(--red) 4px,transparent 5px) 0 0/36px 10px,radial-gradient(circle,var(--gold) 4px,transparent 5px) 18px 0/36px 10px;opacity:.9}
+h1{font:800 clamp(30px,6vw,56px)/1.1 Cinzel,Georgia,serif;margin:0;color:var(--gold);letter-spacing:1px}
+.sub{color:var(--mut);margin-top:8px}
+.badge{display:inline-block;margin-top:14px;padding:5px 14px;border:1px solid var(--gold);border-radius:99px;color:var(--gold);font-size:13px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:6px;justify-content:center;flex-wrap:wrap;padding:10px;background:rgba(7,23,15,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);margin:0 -16px 24px}
+nav a{color:var(--snow);text-decoration:none;padding:6px 14px;border-radius:99px;font-size:14px}
+nav a:hover{background:var(--red)}
+section{margin-bottom:44px}
+h2{font:800 26px Cinzel,Georgia,serif;color:var(--gold);margin:0 0 6px}
+.note{color:var(--mut);font-size:13px;margin:0 0 16px}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+table{width:100%;border-collapse:collapse;min-width:620px}
+th,td{padding:10px 12px;text-align:center;border-bottom:1px solid var(--line)}
+th{background:var(--card2);color:var(--gold);font-weight:600;font-size:13px}
+td.t{text-align:left;font-weight:600}
+tr.q1 td:first-child{box-shadow:inset 4px 0 var(--gold)}tr.q2 td:first-child{box-shadow:inset 4px 0 #3fae6d}tr.out td{opacity:.6}
+.pts{color:var(--gold);font-weight:800}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--mut);margin-top:10px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+input.tn{background:var(--card2);border:1px solid var(--line);color:var(--snow);border-radius:8px;padding:7px 10px;width:100%;font:inherit}
+.teams{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-bottom:8px}
+.md{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.day h3{margin:0;padding:10px 14px;background:linear-gradient(90deg,var(--red),#8f2230);font-size:14px;font-weight:600;display:flex;justify-content:space-between}
+.m{display:grid;grid-template-columns:44px 1fr 74px 1fr;gap:6px;align-items:center;padding:9px 12px;border-top:1px solid var(--line);font-size:13px}
+.m .tm{color:var(--gold);font-size:12px}.m .a{text-align:right}.m .w{font-weight:700;color:var(--gold)}
+.sc{display:flex;gap:3px;justify-content:center}
+.sc input{width:30px;text-align:center;background:var(--bg);border:1px solid var(--line);color:var(--snow);border-radius:6px;padding:3px 0;font:inherit;font-size:13px}
+select{background:var(--card2);color:var(--snow);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font:inherit;margin-bottom:14px}
+.br{display:grid;grid-template-columns:repeat(4,minmax(210px,1fr));grid-template-rows:auto auto auto;gap:16px 34px;min-width:920px;align-items:center}
+.col{font-size:12px;color:var(--mut);text-align:center;text-transform:uppercase;letter-spacing:1px}
+.pm{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.pm.gf{border-color:var(--gold);box-shadow:0 0 24px rgba(233,196,106,.25)}
+.pm .hd{display:flex;justify-content:space-between;background:var(--card2);padding:5px 10px;font-size:11px;color:var(--gold)}
+.pm .r{display:flex;justify-content:space-between;align-items:center;gap:6px;padding:7px 10px;font-size:13px}
+.pm .r.win{background:rgba(233,196,106,.14);font-weight:700}
+.pm .ft{padding:5px 10px;font-size:11px;color:var(--mut);border-top:1px solid var(--line)}
+.up{color:#7fd6a0}.lo{color:#ff9aa2}
+.pl{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-top:20px}
+.pl div{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:10px;padding:10px 14px;font-size:13px}
+.pl b{color:var(--gold)}
+footer{text-align:center;color:var(--mut);font-size:12px;padding:20px}
 
-<body>
-<canvas id="snow" aria-hidden="true"></canvas>
-
-<header>
-<div class="lights"></div>
-<div class="hwrap">
-<a class="brand" href="#beranda">
-<span class="logo hex">SL</span>
-<span class="bname2">
-TURNAMEN MOBILE LEGEND SL S3
-<small>🎄 EDISI NATAL · SEASON 3</small>
-</span>
-</a>
-<nav>
-<a href="#beranda">Beranda</a>
-<a href="#jadwal">Jadwal</a>
-<a href="#klasemen">Klasemen</a>
-<a href="#playoff">Playoff</a>
-<a href="#peraturan">Peraturan</a>
-<a href="#prizepool">Prize Pool</a>
-</nav>
-</div>
-</header>
-
+#adminOpen{position:fixed;right:18px;bottom:18px;z-index:20;background:var(--gold);color:#14251a;border:0;border-radius:999px;padding:12px 18px;font:600 14px Poppins;box-shadow:0 8px 28px #0008;cursor:pointer}
+#adminOverlay{display:none;position:fixed;inset:0;z-index:30;background:#000b;padding:18px;overflow:auto}
+#adminBox{max-width:900px;margin:30px auto;background:#0b2116;border:1px solid var(--gold);border-radius:16px;padding:20px;box-shadow:0 20px 70px #000b}
+#adminBox h2{margin-top:8px}.adminTop{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.adminGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.adminField{display:flex;flex-direction:column;gap:5px;color:var(--mut);font-size:12px}
+.adminField input,.adminField select{width:100%;margin:0;background:var(--card2);border:1px solid var(--line);border-radius:8px;color:var(--snow);padding:9px;font:inherit}
+.adminSection{border-top:1px solid var(--line);margin-top:18px;padding-top:14px}
+.adminActions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.adminActions button,.adminClose{border:1px solid var(--line);border-radius:8px;padding:9px 13px;background:var(--card2);color:var(--snow);font:600 13px Poppins;cursor:pointer}
+.adminActions .primary{background:var(--gold);color:#14251a;border-color:var(--gold)}
+.adminHint{color:var(--mut);font-size:12px}
+.adminRows{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(max-width:560px){.adminRows{grid-template-columns:1fr}#adminBox{padding:14px;margin:8px auto}}
+</style></head><body>
+<div id="snow"></div>
 <main>
+<header><div class="lights"></div><div class="badge">🎄 Natal 2026 · Season Special</div>
+<h1>MLBB Spesial Christmas Srilanka</h1><div class="sub">Turnamen Mobile Legends: Bang Bang · 8 Tim · Klasemen + Playoff Double Elimination</div></header>
+<nav><a href="#tim">Tim</a><a href="#klasemen">Klasemen</a><a href="#jadwal">Jadwal Liga</a><a href="#playoff">Jadwal Playoff</a><a href="#bagan">Bagan</a></nav>
+<button id="adminOpen" type="button">⚙ Admin Panel</button>
 
-<!-- BERANDA -->
-<div class="page" data-page="beranda">
+<section id="tim"><h2>🎁 Daftar Tim</h2><p class="note">Ketik untuk mengganti nama tim. Seluruh jadwal, klasemen, dan bagan ikut berubah.</p><div class="teams" id="teams"></div></section>
+<section id="klasemen"><h2>⭐ Klasemen</h2><p class="note">Bo3 · Menang 2-0 = 3 poin · 2-1 = 2 poin · Kalah 1-2 = 1 poin · 0-2 = 0 poin. Tie-break: selisih game, lalu jumlah game menang.</p>
+<div class="wrap"><table id="st"></table></div>
+<div class="legend"><span><i style="background:var(--gold)"></i>Peringkat 1-2 · Upper Bracket</span><span><i style="background:#3fae6d"></i>Peringkat 3-6 · Lower Bracket</span><span><i style="background:#555"></i>Peringkat 7-8 · Tersingkir</span></div></section>
+<section id="jadwal"><h2>📅 Jadwal Pertandingan Liga</h2><p class="note">Round robin, tiap tim bertemu semua tim lain 1 kali (7 matchday, 28 pertandingan). Isi skor game pada kotak di tengah.</p>
+<select id="flt"></select><div class="md" id="md"></div></section>
+<section id="playoff"><h2>🏆 Jadwal Playoff</h2><p class="note">Peringkat 1-2 langsung ke Upper Bracket Final, peringkat 3-6 mulai dari Lower Bracket. Tanggal dan jam dapat disesuaikan panitia.</p><div class="pl" id="pl"></div></section>
+<section id="bagan"><h2>🎄 Bagan Playoff</h2><p class="note">Isi skor untuk memajukan pemenang secara otomatis. Babak playoff akan terisi nama tim setelah semua pertandingan liga selesai.</p><div class="wrap" style="padding:18px"><div class="br" id="br"></div></div></section>
+<footer>MLBB Christmas Cup 2026 · Selamat Natal & semoga menang! 🎅</footer>
 
-<section class="hero clip-cut">
-<div class="blob"></div>
-<div class="tree" aria-hidden="true">🎄</div>
-<div class="heroin">
-<div class="row">
-<span class="tag gold">🎅 EDISI NATAL</span>
-<span class="tag">SEASON 3</span>
-<span class="tag">PENDAFTARAN DIBUKA</span>
-</div>
-
-<h2 class="glow">Mobile Legend<br><span class="gold">SL S3</span></h2>
-
-<p class="lead">
-10 tim, 2 grup, satu juara. Fase grup BO3 lalu playoff double elimination hingga Grand Final BO7. Rayakan Natal di Land of Dawn! ❄️
-</p>
-
-<div class="row mt8">
-<a class="btn primary" href="#jadwal">Lihat Jadwal</a>
-<a class="btn ghost" href="#peraturan">Peraturan</a>
-</div>
-</div>
-</section>
-
-<section class="stats">
-<div class="stat"><div class="statnum">10</div><div class="lbl">Tim</div></div>
-<div class="stat"><div class="statnum">2</div><div class="lbl">Grup</div></div>
-<div class="stat"><div class="statnum">20</div><div class="lbl">Match Grup</div></div>
-<div class="stat"><div class="statnum">14</div><div class="lbl">Match Playoff</div></div>
-</section>
-
-<section>
-<div class="sechead">
-<h3>Peserta Turnamen</h3>
-<span class="muted">10 Slot Tim</span>
-</div>
-
-<div class="grid2">
-<div class="panel">
-<div class="panelhead gold">GRUP A</div>
-<ul class="list" id="teams-a"></ul>
-</div>
-<div class="panel">
-<div class="panelhead gold">GRUP B</div>
-<ul class="list" id="teams-b"></ul>
-</div>
-</div>
-</section>
-</div>
-
-<!-- JADWAL -->
-<div class="page" data-page="jadwal">
-<div class="pagehead">
-<p class="kicker">FASE GRUP</p>
-<h1>Jadwal</h1>
-<p class="sub">
-10 tim · 2 grup · 5 hari pertandingan. Setiap malam pukul 21:15–22:30, Waktu Sri Lanka (UTC+5:30). Tanggal pasti diumumkan saat technical meeting.
-</p>
-</div>
-
-<div class="stack" id="schedule-days"></div>
-</div>
-
-<!-- KLASEMEN -->
-<div class="page" data-page="klasemen">
-<div class="pagehead">
-<p class="kicker">FASE GRUP</p>
-<h1>Klasemen</h1>
-<p class="sub">
-Menang 3 poin. Kalah 0 poin. Empat tim teratas dari setiap grup lolos ke playoff.
-</p>
-</div>
-
-<div class="grid2">
-<div class="panel scroll">
-<div class="panelhead gold">GRUP A</div>
-<table>
-<thead>
-<tr>
-<th>#</th><th>TIM</th><th>M</th><th>W</th><th>L</th><th>+/-</th><th>PTS</th>
-</tr>
-</thead>
-<tbody id="standings-a"></tbody>
-</table>
-</div>
-
-<div class="panel scroll">
-<div class="panelhead gold">GRUP B</div>
-<table>
-<thead>
-<tr>
-<th>#</th><th>TIM</th><th>M</th><th>W</th><th>L</th><th>+/-</th><th>PTS</th>
-</tr>
-</thead>
-<tbody id="standings-b"></tbody>
-</table>
-</div>
-</div>
-
-<p class="note">
-Keterangan: M = Main, W = Menang, L = Kalah, +/- = Selisih game, PTS = Poin. Data awal seluruh tim adalah 0 dan akan diperbarui setelah pertandingan.
-</p>
-</div>
-
-<!-- PLAYOFF -->
-<div class="page" data-page="playoff">
-<div class="pagehead">
-<p class="kicker">DOUBLE ELIMINATION</p>
-<h1>Playoff</h1>
-<p class="sub">
-8 tim terbaik (4 per grup). Kalah sekali turun ke lower bracket, kalah dua kali gugur.
-</p>
-</div>
-
-<div class="stack big">
-
-<section>
-<h3 class="brk">Upper Bracket</h3>
-<div class="bracket">
-
-<div class="col">
-<div class="panel minw">
-<div class="pfhead"><span>U1 · BO3</span><span class="muted">NORMAL BAN</span></div>
-<div class="pf"><span>Juara 1 Grup A</span><span class="dash">—</span></div>
-<div class="pf"><span>Peringkat 3 Grup B</span><span class="dash">—</span></div>
-</div>
-
-<div class="panel minw">
-<div class="pfhead"><span>U2 · BO3</span><span class="muted">NORMAL BAN</span></div>
-<div class="pf"><span>Juara 2 Grup B</span><span class="dash">—</span></div>
-<div class="pf"><span>Peringkat 4 Grup A</span><span class="dash">—</span></div>
-</div>
-
-<div class="panel minw">
-<div class="pfhead"><span>U3 · BO3</span><span class="muted">NORMAL BAN</span></div>
-<div class="pf"><span>Juara 1 Grup B</span><span class="dash">—</span></div>
-<div class="pf"><span>Peringkat 3 Grup A</span><span class="dash">—</span></div>
-</div>
-
-<div class="panel minw">
-<div class="pfhead"><span>U4 · BO3</span><span class="muted">NORMAL BAN</span></div>
-<div class="pf"><span>Juara 2 Grup A</span><span class="dash">—</span></div>
-<div class="pf"><span>Peringkat 4 Grup B</span><span class="dash">—</span></div>
-</div>
-</div>
-
-<div class="col">
-<div class="panel minw">
-<div class="pfhead"><span>US1 · BO5</span><span class="gold">GLOBAL BAN</span></div>
-<div class="pf"><span>Pemenang U1</span><span class="dash">—</span></div>
-<div class="pf"><span>Pemenang U2</span><span class="dash">—</span></div>
-</div>
-
-<div class="panel minw">
-<div class="pfhead"><span>US2 · BO5</span><span class="gold">GLOBAL BAN</span></div>
-<div class="pf"><span>Pemenang U3</span><span class="dash">—</span></div>
-<div class="pf"><span>Pemenang U4</span><span class="dash">—</span></div>
-</div>
-</div>
-
-<div class="col">
-<div class="panel minw">
-<div class="pfhead"><span>UF · BO5</span><span class="gold">GLOBAL BAN</span></div>
-<div class="pf"><span>Pemenang US1</span><span class="dash">—</span></div>
-<div class="pf"><span>Pemenang US2</span><span class="dash">—</span></div>
-</div>
-</div>
-</div>
-</section>
-
-<section>
-<h3 class="brk">Lower Bracket</h3>
-<div class="bracket">
-
-<div class="col">
-<div class="panel minw">
-<div class="pfhead"><span>L1 · BO3</span><span class="muted">NORMAL BAN</span></div>
-<div class="pf"><span>Kalah U1</span><span class="dash">—</span></div>
-<div class="pf"><span>Kalah U2</span><span class="dash">—</span></div>
-</div>
-
-<div class="panel minw">
-<div class="pfhead"><span>L2 · BO3</span><span class="muted">NORMAL BAN</span></div>
-<div class="pf"><span>Kalah U3</span><span class="dash">—</span></div>
-<div class="pf"><span>Kalah U4</span><span class="dash">—</span></div>
-</div>
-</div>
-
-<div class="col">
-<div class="panel minw">
-<div class="pfhead"><span>L3 · BO3</span><span class="gold">GLOBAL BAN</span></div>
-<div class="pf"><span>Pemenang L1</span><span class="dash">—</span></div>
-<div class="pf"><span>Kalah US2</span><span class="dash">—</span></div>
-</div>
-
-<div class="panel minw">
-<div class="pfhead"><span>L4 · BO3</span><span class="gold">GLOBAL BAN</span></div>
-<div class="pf"><span>Pemenang L2</span><span class="dash">—</span></div>
-<div class="pf"><span>Kalah US1</span><span class="dash">—</span></div>
-</div>
-</div>
-
-<div class="col">
-<div class="panel minw">
-<div class="pfhead"><span>LS · BO3</span><span class="gold">GLOBAL BAN</span></div>
-<div class="pf"><span>Pemenang L3</span><span class="dash">—</span></div>
-<div class="pf"><span>Pemenang L4</span><span class="dash">—</span></div>
-</div>
-</div>
-
-<div class="col">
-<div class="panel minw">
-<div class="pfhead"><span>LF · BO3</span><span class="gold">GLOBAL BAN</span></div>
-<div class="pf"><span>Pemenang LS</span><span class="dash">—</span></div>
-<div class="pf"><span>Kalah UF</span><span class="dash">—</span></div>
-</div>
-</div>
-</div>
-</section>
-
-<section class="gf">
-<span class="tag gold">GRAND FINAL · BO7</span>
-<div class="panel minw">
-<div class="pfhead"><span>GF · BO7</span><span class="gold">GLOBAL BAN</span></div>
-<div class="pf"><span>Pemenang UF</span><span class="dash">—</span></div>
-<div class="pf"><span>Pemenang LF</span><span class="dash">—</span></div>
-</div>
-</section>
-
-</div>
-</div>
-
-<!-- PERATURAN -->
-<div class="page" data-page="peraturan">
-<div class="pagehead">
-<p class="kicker">PERATURAN RESMI</p>
-<h1>Rules Turnamen</h1>
-<p class="sub">
-Seluruh tim dan pemain wajib memahami serta mematuhi peraturan TURNAMEN MOBILE LEGEND SL S3.
-</p>
-</div>
-
-<div class="panel">
-<ol class="rules">
-<li><span class="rn">01</span><span class="muted">No Cheat &amp; No Map Hack.</span></li>
-<li><span class="rn">02</span><span class="muted">Pemain harus sesuai dengan data yang didaftarkan.</span></li>
-<li><span class="rn">03</span><span class="muted">Masing-masing tim hanya boleh pause 2 kali dalam 1 game. Pause pertama maksimal 5 menit dan pause kedua maksimal 4 menit. Jarak antara kedua pause minimal 5 menit.</span></li>
-<li><span class="rn">04</span><span class="muted">Dilarang chat in-game.</span></li>
-<li><span class="rn">05</span><span class="muted">Hanya diperbolehkan taunting recall dan emote.</span></li>
-<li><span class="rn">06</span><span class="muted">Masalah jaringan dan keterlambatan menjadi tanggung jawab tim masing-masing.</span></li>
-<li><span class="rn">07</span><span class="muted">Venue online, bebas di mana saja.</span></li>
-<li><span class="rn">08</span><span class="muted">Maksimal dispensasi keterlambatan masuk lobby 10 menit. Melewati batas waktu, lawan menang WO.</span></li>
-<li><span class="rn">09</span><span class="muted">Jika poin klasemen pada batas kelolosan imbang, diadakan rematch antara kedua tim (BO1).</span></li>
-<li><span class="rn">10</span><span class="muted">Tidak ada permintaan perubahan jadwal dengan alasan apa pun. Pastikan membawa cadangan dan pemain tersedia pada jam pertandingan.</span></li>
-<li><span class="rn">11</span><span class="muted">Pembatalan pendaftaran tidak diterima. Tim tetap harus membayar biaya pendaftaran normal.</span></li>
-<li><span class="rn">12</span><span class="muted">Pergantian pemain dan nickname terakhir saat technical meeting. Setelah itu, pergantian harus dikonfirmasi kepada wasit atau panitia.</span></li>
-<li><span class="rn">13</span><span class="muted">Dilarang bermain menggunakan nickname yang berbeda dari data pendaftaran sebelum konfirmasi kepada wasit atau panitia.</span></li>
-<li><span class="rn">14</span><span class="muted">Jika jaringan tidak stabil sebelum menit 5, pertandingan dapat diulang dengan persetujuan lawan dan wasit, menggunakan draft hero yang sama persis.</span></li>
-<li><span class="rn">15</span><span class="muted">Untuk meminta pertandingan ulang, ajukan pause terlebih dahulu lalu sampaikan permintaan kepada wasit.</span></li>
-<li><span class="rn">16</span><span class="muted">Fase grup menggunakan NORMAL BAN.</span></li>
-<li><span class="rn">17</span><span class="muted">Perempat final upper bracket dan Lower Babak 1–2 menggunakan NORMAL BAN.</span></li>
-<li><span class="rn">18</span><span class="muted">Upper Semifinal, Upper Final, Lower Semifinal, Lower Final dan Grand Final menggunakan GLOBAL BAN.</span></li>
-<li><span class="rn">19</span><span class="muted">GLOBAL BAN: hero yang sudah dipakai oleh tim sendiri maupun lawan tidak boleh digunakan kembali pada game berikutnya dalam seri yang sama.</span></li>
-<li><span class="rn">20</span><span class="muted">Keputusan wasit dan panitia mutlak.</span></li>
-</ol>
-</div>
-</div>
-
-<!-- PRIZE POOL -->
-<div class="page" data-page="prizepool">
-<div class="pagehead">
-<p class="kicker">HADIAH RESMI</p>
-<h1>Prize Pool</h1>
-<p class="sub">Nominal hadiah akan diumumkan oleh panitia. 🎁</p>
-</div>
-
-<div class="grid3">
-<div class="panel center p8 top">
-<div class="hex big">1</div>
-<h3 class="up">Juara 1</h3>
-<div class="amt">TBA</div>
-</div>
-
-<div class="panel center p8">
-<div class="hex big">2</div>
-<h3 class="up">Juara 2</h3>
-<div class="amt">TBA</div>
-</div>
-
-<div class="panel center p8">
-<div class="hex big">3</div>
-<h3 class="up">Juara 3</h3>
-<div class="amt">TBA</div>
-</div>
-</div>
-
-<div class="grid2 mt5">
-<div class="panel between p6">
-<span class="up">MVP Turnamen</span>
-<span class="amt2">TBA</span>
-</div>
-<div class="panel between p6">
-<span class="up">Savage Terbanyak</span>
-<span class="amt2">TBA</span>
-</div>
-</div>
+<div id="adminOverlay" role="dialog" aria-modal="true" aria-label="Admin Panel">
+  <div id="adminBox">
+    <div class="adminTop"><div><h2>⚙ Admin Panel</h2><div class="adminHint">Kelola data MLBB Christmas Cup 2026</div></div><button class="adminClose" id="adminClose">Tutup ✕</button></div>
+    <div id="adminLogin">
+      <div class="adminSection"><p>Masukkan PIN admin untuk mengelola turnamen.</p>
+        <div class="adminGrid"><label class="adminField">PIN Admin<input id="adminPin" type="password" placeholder="PIN admin"></label></div>
+        <div class="adminActions"><button class="primary" id="adminLoginBtn">Masuk</button></div>
+        <p class="adminHint">PIN awal: <b>admin123</b>. Ubah nilai ADMIN_PIN pada script sebelum website dipublikasikan.</p>
+        <p id="adminLoginError" style="color:#ff9aa2"></p>
+      </div>
+    </div>
+    <div id="adminContent" hidden>
+      <div class="adminSection"><h3>Nama Tim</h3><div id="adminTeams" class="adminGrid"></div></div>
+      <div class="adminSection"><h3>Hasil Liga (Bo3)</h3><p class="adminHint">Isi skor 0–2. Hasil valid otomatis memperbarui klasemen.</p><div id="adminLeague" class="adminRows"></div></div>
+      <div class="adminSection"><h3>Hasil Playoff</h3><p class="adminHint">Isi skor sesuai format Bo3 atau Bo5.</p><div id="adminPlayoff" class="adminRows"></div></div>
+      <div class="adminSection"><h3>Jadwal Matchday</h3><div id="adminDates" class="adminGrid"></div></div>
+      <div class="adminSection"><h3>Jadwal Playoff</h3><div id="adminPODates" class="adminGrid"></div></div>
+      <div class="adminActions">
+        <button class="primary" id="adminSave">Simpan Perubahan</button>
+        <button id="adminExport">Ekspor Backup JSON</button>
+        <button id="adminImport">Impor Backup JSON</button>
+        <button id="adminLogout">Keluar Admin</button>
+        <input id="adminFile" type="file" accept="application/json" hidden>
+      </div>
+      <p class="adminHint" id="adminStatus">Perubahan tersimpan di browser ini.</p>
+    </div>
+  </div>
 </div>
 
 </main>
-
-<footer>
-🎄 TURNAMEN MOBILE LEGEND SL S3 — SEASON 3 · SELAMAT NATAL 🎄
-</footer>
-
 <script>
-// NAVIGASI HALAMAN
-const pages=[...document.querySelectorAll('.page')];
-const links=[...document.querySelectorAll('nav a')];
-
-function show(){
-const id=(location.hash||'#beranda').slice(1);
-const ok=pages.some(p=>p.dataset.page===id)?id:'beranda';
-
-pages.forEach(p=>p.classList.toggle('on',p.dataset.page===ok));
-links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+ok));
-
-window.scrollTo(0,0);
-}
-
-window.addEventListener('hashchange',show);
-show();
-
-
-// DATA PESERTA
-const teamsA=['A1','A2','A3','A4','A5'];
-const teamsB=['B1','B2','B3','B4','B5'];
-
-function renderTeams(teams,target){
-document.getElementById(target).innerHTML=teams.map(t=>`
-<li>
-<div class="badge">
-<span class="hex">${t}</span>
-<span class="bname">Slot ${t}</span>
-</div>
-</li>
-`).join('');
-}
-
-renderTeams(teamsA,'teams-a');
-renderTeams(teamsB,'teams-b');
-
-
-// JADWAL ROUND ROBIN
-// Setiap tim bertemu satu kali dengan semua lawan dalam grup.
-// Setiap hari 2 pertandingan per grup.
-// Setiap tim mendapat 1 kali bye.
-
-const fixtures=[
-[
-['A2','A5'],
-['B2','B5'],
-['A3','A4'],
-['B3','B4']
-],
-[
-['A1','A5'],
-['B1','B5'],
-['A2','A3'],
-['B2','B3']
-],
-[
-['A1','A4'],
-['B1','B4'],
-['A5','A3'],
-['B5','B3']
-],
-[
-['A1','A3'],
-['B1','B3'],
-['A4','A2'],
-['B4','B2']
-],
-[
-['A1','A2'],
-['B1','B2'],
-['A4','A5'],
-['B4','B5']
-]
-];
-
-const schedule=document.getElementById('schedule-days');
-
-schedule.innerHTML=fixtures.map((day,index)=>`
-<section>
-<div class="dayhead">
-<h3>Hari ${index+1}</h3>
-<span class="tag">4 MATCH</span>
-</div>
-
-<div class="grid2">
-${day.map((match,i)=>`
-<div class="panel pad">
-<div class="meta">
-<span>G${index*4+i+1} · GRUP ${match[0][0]} · BO3</span>
-<span>WASIT ${i+1}</span>
-</div>
-
-<div class="vs">
-<div class="badge">
-<span class="hex">${match[0]}</span>
-<span class="bname">Slot ${match[0]}</span>
-</div>
-
-<span class="vtxt">VS</span>
-
-<div class="badge">
-<span class="hex">${match[1]}</span>
-<span class="bname">Slot ${match[1]}</span>
-</div>
-</div>
-</div>
-`).join('')}
-</div>
-
-</section>
-`).join('');
-
-
-// KLASEMEN
-function renderStandings(teams,target){
-document.getElementById(target).innerHTML=teams.map((t,i)=>`
-<tr class="${i<4?'q':''}">
-<td class="rank ${i<4?'gold':'muted'}">${i+1}</td>
-<td>
-<div class="badge">
-<span class="hex">${t}</span>
-<span class="bname">Slot ${t}</span>
-</div>
-</td>
-<td class="muted cellnum">0</td>
-<td class="muted cellnum">0</td>
-<td class="muted cellnum">0</td>
-<td class="muted cellnum">0</td>
-<td class="muted cellnum">0</td>
-</tr>
-`).join('');
-}
-
-renderStandings(teamsA,'standings-a');
-renderStandings(teamsB,'standings-b');
-
-
-// ANIMASI SALJU NATAL
+var N=["Tim 1","Tim 2","Tim 3","Tim 4","Tim 5","Tim 6","Tim 7","Tim 8"],R={},P={};
+var DATES=["Sab, 5 Des","Min, 6 Des","Sab, 12 Des","Min, 13 Des","Sab, 19 Des","Min, 20 Des","Rab, 23 Des"],TIMES=["19:00","20:00","21:00","22:00"];
+var M=[];(function(){var a=[0,1,2,3,4,5,6,7];for(var r=0;r<7;r++){for(var i=0;i<4;i++){var x=a[i],y=a[7-i];if((r+i)%2)var t=x,x=y,y=t;M.push({id:"m"+r+i,r:r,t:TIMES[i],h:x,a:y})}a=[a[0],a[7]].concat(a.slice(1,7))}})();
+var PO={L1:{n:"Lower Bracket R1",d:"Sab, 26 Des",t:"19:00",bo:3,ft:"Menang → L3 · Kalah tersingkir"},L2:{n:"Lower Bracket R1",d:"Sab, 26 Des",t:"20:00",bo:3,ft:"Menang → L3 · Kalah tersingkir"},
+UF:{n:"Upper Bracket Final",d:"Min, 27 Des",t:"20:00",bo:5,ft:"Menang → Grand Final · Kalah → Lower Final"},L3:{n:"Lower Bracket R2",d:"Min, 27 Des",t:"19:00",bo:3,ft:"Menang → Lower Final · Kalah tersingkir"},
+LF:{n:"Lower Bracket Final",d:"Rab, 30 Des",t:"20:00",bo:5,ft:"Menang → Grand Final · Kalah tersingkir"},GF:{n:"Grand Final",d:"Kam, 31 Des",t:"20:00",bo:5,ft:"Juara MLBB Christmas Cup 2026 🏆"}};
+var $=function(i){return document.getElementById(i)};
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")}
+function stand(){var s=N.map(function(n,i){return{i:i,p:0,w:0,l:0,gw:0,gl:0,pl:0,pts:0}}),done=0;
+M.forEach(function(m){var v=R[m.id];if(!v||v[0]===""||v[1]===""||v[0]==v[1])return;var a=+v[0],b=+v[1];if(Math.max(a,b)!=2||Math.min(a,b)>1)return;done++;
+[[m.h,a,b],[m.a,b,a]].forEach(function(z){var t=s[z[0]];t.p++;t.gw+=z[1];t.gl+=z[2];if(z[1]>z[2]){t.w++;t.pts+=z[2]?2:3}else{t.l++;t.pts+=z[1]?1:0}})});
+s.sort(function(x,y){return y.pts-x.pts||(y.gw-y.gl)-(x.gw-x.gl)||y.gw-x.gw||x.i-y.i});return{s:s,done:done}}
+function rank(){var o=stand();return{o:o,nm:function(k){return o.done==28?N[o.s[k-1].i]:"Peringkat "+k}}}
+function mrow(m){var v=R[m.id]||["",""],w=v[0]!==""&&v[1]!==""&&v[0]!=v[1]?(+v[0]>+v[1]?0:1):-1;
+return'<div class="m"><span class="tm">'+m.t+'</span><span class="a'+(w==0?" w":"")+'">'+esc(N[m.h])+'</span><span class="sc"><input inputmode="numeric" maxlength="1" data-m="'+m.id+'" data-k="0" value="'+v[0]+'"><input inputmode="numeric" maxlength="1" data-m="'+m.id+'" data-k="1" value="'+v[1]+'"></span><span class="'+(w==1?"w":"")+'">'+esc(N[m.a])+'</span></div>'}
+function render(){var q=rank(),o=q.o;
+var h='<tr><th>#</th><th style="text-align:left">Tim</th><th>M</th><th>Mn</th><th>K</th><th>GM</th><th>GK</th><th>+/-</th><th>Poin</th></tr>';
+o.s.forEach(function(t,k){h+='<tr class="'+(k<2?"q1":k<6?"q2":"out")+'"><td>'+(k+1)+'</td><td class="t">'+esc(N[t.i])+'</td><td>'+t.p+'</td><td>'+t.w+'</td><td>'+t.l+'</td><td>'+t.gw+'</td><td>'+t.gl+'</td><td>'+(t.gw-t.gl)+'</td><td class="pts">'+t.pts+'</td></tr>'});$("st").innerHTML=h;
+var f=$("flt").value||"all",g="";for(var r=0;r<7;r++){var ms=M.filter(function(m){return m.r==r&&(f=="all"||m.h==f||m.a==f)});if(!ms.length)continue;
+g+='<div class="day"><h3><span>Matchday '+(r+1)+'</span><span>'+DATES[r]+'</span></h3>'+ms.map(mrow).join("")+'</div>'}$("md").innerHTML=g;
+var pm=pmatches(q);var pl="";["L1","L2","L3","UF","LF","GF"].forEach(function(k){var x=PO[k];pl+='<div><b>'+k+' · '+x.n+'</b><br>'+x.d+' · '+x.t+' · Bo'+x.bo+'<br>'+esc(pm[k].a)+' vs '+esc(pm[k].b)+'</div>'});$("pl").innerHTML=pl;
+function card(k,c){var m=pm[k],x=PO[k],v=P[k]||["",""];return'<div class="pm'+(k=="GF"?" gf":"")+'" style="'+c+'"><div class="hd"><span>'+k+' · '+x.n+'</span><span>Bo'+x.bo+'</span></div>'+
+[0,1].map(function(j){return'<div class="r'+(m.w===j?" win":"")+'"><span>'+esc(j?m.b:m.a)+'</span><span class="sc"><input inputmode="numeric" maxlength="1" data-p="'+k+'" data-k="'+j+'" value="'+v[j]+'"></span></div>'}).join("")+'<div class="ft">'+x.d+' · '+x.t+'<br>'+x.ft+'</div></div>'}
+$("br").innerHTML='<div class="col" style="grid-column:1;grid-row:1">Babak 1</div><div class="col" style="grid-column:2;grid-row:1">Babak 2</div><div class="col" style="grid-column:3;grid-row:1">Babak 3</div><div class="col" style="grid-column:4;grid-row:1">Grand Final</div>'+
+card("UF","grid-column:1;grid-row:2")+'<div class="up" style="grid-column:2/4;grid-row:2;border-top:2px dashed #3fae6d;text-align:center;font-size:11px">UPPER BRACKET ▸ pemenang ke Grand Final</div>'+card("GF","grid-column:4;grid-row:2/4")+
+'<div style="grid-column:1;grid-row:3;display:grid;gap:12px">'+card("L1","")+card("L2","")+'</div>'+card("L3","grid-column:2;grid-row:3")+card("LF","grid-column:3;grid-row:3")}
+function pmatches(q){var T={},nm=q.nm;function res(k,a,b){var v=P[k]||["",""],x=PO[k],w=-1,n=x.bo==3?2:3;if(v[0]!==""&&v[1]!==""&&v[0]!=v[1]){var A=+v[0],B=+v[1];if(Math.max(A,B)==n&&Math.min(A,B)<n)w=A>B?0:1}
+T[k]={a:a,b:b,w:w,W:w<0?"Pemenang "+k:(w?b:a),Lz:w<0?"Kalah "+k:(w?a:b)}}
+res("L1",nm(3),nm(6));res("L2",nm(4),nm(5));res("UF",nm(1),nm(2));res("L3",T.L1.W,T.L2.W);res("LF",T.L3.W,T.UF.Lz);res("GF",T.UF.W,T.LF.W);return T}
+function init(){var t="";N.forEach(function(n,i){t+='<input class="tn" data-n="'+i+'" value="'+esc(n)+'" maxlength="22" aria-label="Nama tim '+(i+1)+'">'});$("teams").innerHTML=t;
+var s='<option value="all">Semua tim</option>';N.forEach(function(n,i){s+='<option value="'+i+'">'+esc(n)+'</option>'});var cur=$("flt").value;$("flt").innerHTML=s;$("flt").value=cur||"all"}
+document.addEventListener("change",function(e){var d=e.target.dataset;if(d.n!==undefined){N[+d.n]=e.target.value||"Tim "+(+d.n+1);init()}
+else if(d.m){var v=R[d.m]||["",""];v[+d.k]=e.target.value.replace(/[^0-2]/g,"");R[d.m]=v}
+else if(d.p){var w=P[d.p]||["",""];w[+d.k]=e.target.value.replace(/[^0-5]/g,"");P[d.p]=w}
+render()});
+$("flt").addEventListener("change",render);
+var sn="";for(var i=0;i<26;i++)sn+='<span class="f" style="left:'+(Math.random()*100)+'%;font-size:'+(10+Math.random()*14)+'px;animation-duration:'+(8+Math.random()*10)+'s;animation-delay:-'+(Math.random()*14)+'s">❄</span>';$("snow").innerHTML=sn;
+init();render();
+</script>
+<script>
 (function(){
-if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const ADMIN_PIN = "grupd"; // Ganti PIN ini sebelum dipublikasikan.
+  const STORE_KEY = "mlbb_christmas_cup_2026_data";
+  const $id = id => document.getElementById(id);
+  const overlay = $id("adminOverlay");
+  let loggedIn = false;
 
-const c=document.getElementById('snow');
-const x=c.getContext('2d');
-let W,H,f=[];
-
-function rs(){
-W=c.width=innerWidth;
-H=c.height=innerHeight;
-}
-
-rs();
-addEventListener('resize',rs);
-
-const n=Math.min(90,Math.floor(innerWidth/14));
-
-for(let i=0;i<n;i++){
-f.push({
-x:Math.random()*W,
-y:Math.random()*H,
-r:1+Math.random()*3,
-s:.4+Math.random()*1.2,
-d:Math.random()*6
-});
-}
-
-let t=0;
-
-(function loop(){
-t+=.01;
-x.clearRect(0,0,W,H);
-x.fillStyle='rgba(255,255,255,.85)';
-
-for(const p of f){
-p.y+=p.s;
-p.x+=Math.sin(t+p.d)*.5;
-
-if(p.y>H+5){
-p.y=-5;
-p.x=Math.random()*W;
-}
-
-x.beginPath();
-x.arc(p.x,p.y,p.r,0,6.283);
-x.fill();
-}
-
-requestAnimationFrame(loop);
-})();
+  function snapshot(){
+    return {N:N.slice(), R:JSON.parse(JSON.stringify(R)), P:JSON.parse(JSON.stringify(P)),
+      DATES:DATES.slice(), PO:JSON.parse(JSON.stringify(PO))};
+  }
+  function applyData(d){
+    if(!d || !Array.isArray(d.N) || d.N.length!==8) throw new Error("Format backup tidak valid.");
+    N=d.N.map((x,i)=>String(x||("Tim "+(i+1))).slice(0,22));
+    R=d.R||{}; P=d.P||{};
+    if(Array.isArray(d.DATES) && d.DATES.length===7) DATES=d.DATES;
+    if(d.PO && typeof d.PO==="object") Object.keys(PO).forEach(k=>{
+      if(d.PO[k]) { PO[k].d=String(d.PO[k].d||PO[k].d); PO[k].t=String(d.PO[k].t||PO[k].t); }
+    });
+    init(); render(); buildAdmin();
+  }
+  function save(){
+    localStorage.setItem(STORE_KEY, JSON.stringify(snapshot()));
+    $id("adminStatus").textContent="✓ Tersimpan di browser ini.";
+  }
+  function load(){
+    try { const raw=localStorage.getItem(STORE_KEY); if(raw) applyData(JSON.parse(raw)); }
+    catch(e){ console.warn("Data tersimpan tidak dapat dibaca:",e); }
+  }
+  function field(label,id,value,type="text"){
+    return `<label class="adminField">${label}<input type="${type}" id="${id}" value="${String(value??"").replace(/&/g,"&amp;").replace(/"/g,"&quot;")}"></label>`;
+  }
+  function buildAdmin(){
+    $id("adminTeams").innerHTML=N.map((n,i)=>field("Tim "+(i+1),"at_"+i,n)).join("");
+    $id("adminLeague").innerHTML=M.map(m=>{
+      const v=R[m.id]||["",""];
+      return `<label class="adminField">MD${m.r+1} · ${N[m.h]} vs ${N[m.a]}<div style="display:flex;gap:6px"><input aria-label="Skor ${N[m.h]}" id="ar_${m.id}_0" type="number" min="0" max="2" placeholder="0" value="${v[0]}"><input aria-label="Skor ${N[m.a]}" id="ar_${m.id}_1" type="number" min="0" max="2" placeholder="0" value="${v[1]}"></div></label>`;
+    }).join("");
+    $id("adminPlayoff").innerHTML=Object.keys(PO).map(k=>{
+      const v=P[k]||["",""];
+      return `<label class="adminField">${k} · ${PO[k].n} (Bo${PO[k].bo})<div style="display:flex;gap:6px"><input type="number" min="0" max="${PO[k].bo===3?2:3}" id="ap_${k}_0" placeholder="0" value="${v[0]}"><input type="number" min="0" max="${PO[k].bo===3?2:3}" id="ap_${k}_1" placeholder="0" value="${v[1]}"></div></label>`;
+    }).join("");
+    $id("adminDates").innerHTML=DATES.map((d,i)=>field("Matchday "+(i+1),"ad_"+i,d)).join("");
+    $id("adminPODates").innerHTML=Object.keys(PO).map(k=>`<div class="adminGrid" style="grid-template-columns:1fr 1fr"><label class="adminField">${k} · Tanggal<input id="pod_${k}" value="${PO[k].d}"></label><label class="adminField">${k} · Jam<input id="pot_${k}" value="${PO[k].t}"></label></div>`).join("");
+  }
+  function open(){overlay.style.display="block";document.body.style.overflow="hidden";$id("adminPin").focus();}
+  function close(){overlay.style.display="none";document.body.style.overflow="";}
+  $id("adminOpen").addEventListener("click",open);
+  $id("adminClose").addEventListener("click",close);
+  overlay.addEventListener("click",e=>{if(e.target===overlay)close();});
+  $id("adminLoginBtn").addEventListener("click",()=>{
+    if($id("adminPin").value===ADMIN_PIN){
+      loggedIn=true;$id("adminLogin").hidden=true;$id("adminContent").hidden=false;
+      $id("adminLoginError").textContent="";buildAdmin();
+    } else $id("adminLoginError").textContent="PIN salah. Coba lagi.";
+  });
+  $id("adminPin").addEventListener("keydown",e=>{if(e.key==="Enter")$id("adminLoginBtn").click();});
+  $id("adminSave").addEventListener("click",()=>{
+    if(!loggedIn)return;
+    N=N.map((n,i)=>$id("at_"+i).value.trim().slice(0,22)||("Tim "+(i+1)));
+    M.forEach(m=>{R[m.id]=[0,1].map(j=>$id("ar_"+m.id+"_"+j).value);});
+    Object.keys(PO).forEach(k=>{P[k]=[0,1].map(j=>$id("ap_"+k+"_"+j).value);
+      PO[k].d=$id("pod_"+k).value;PO[k].t=$id("pot_"+k).value;});
+    DATES=DATES.map((d,i)=>$id("ad_"+i).value);
+    init();render();buildAdmin();save();
+  });
+  $id("adminExport").addEventListener("click",()=>{
+    const blob=new Blob([JSON.stringify(snapshot(),null,2)],{type:"application/json"});
+    const url=URL.createObjectURL(blob),a=document.createElement("a");
+    a.href=url;a.download="mlbb-christmas-cup-backup.json";a.click();URL.revokeObjectURL(url);
+  });
+  $id("adminImport").addEventListener("click",()=>$id("adminFile").click());
+  $id("adminFile").addEventListener("change",async e=>{
+    const f=e.target.files[0];if(!f)return;
+    try{applyData(JSON.parse(await f.text()));save();$id("adminStatus").textContent="✓ Backup berhasil diimpor dan disimpan.";}
+    catch(err){$id("adminStatus").textContent="Gagal impor: "+err.message;}
+    e.target.value="";
+  });
+  $id("adminLogout").addEventListener("click",()=>{
+    loggedIn=false;$id("adminContent").hidden=true;$id("adminLogin").hidden=false;
+    $id("adminPin").value="";close();
+  });
+  // Simpan juga edit yang dilakukan dari tampilan publik yang sudah tersedia.
+  document.addEventListener("change",e=>{
+    if(e.target.dataset && (e.target.dataset.n!==undefined || e.target.dataset.m || e.target.dataset.p)){
+      try{save();}catch(_){}
+    }
+  });
+  load();
 })();
 </script>
 
-</body>
-</html>
+</body></html>
